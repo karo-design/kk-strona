@@ -1,0 +1,13 @@
+{
+  "introPresent": false,
+  "activeTag": "BODY",
+  "activeText": "Skip to content\nKarolina Kielar\nAvailabl",
+  "activeId": "",
+  "skipText": "Skip",
+  "skipTabIndex": 0,
+  "skipIsButton": true,
+  "afterTab": {
+    "tag": "A",
+    "text": "Skip to content"
+  }
+}

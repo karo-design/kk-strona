@@ -1,0 +1,106 @@
+{
+  "headers": {
+    "access-control-allow-origin": "*",
+    "age": "255",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-disposition": "inline",
+    "content-encoding": "br",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Fri, 18 Dec 2026 17:39:38 GMT",
+    "etag": "W/\"4269fe27b350b2f1faf1d5786d14fdcf\"",
+    "permissions-policy": "camera=(), microphone=(), geolocation=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-matched-path": "/en",
+    "x-nextjs-prerender": "1",
+    "x-nextjs-stale-time": "300",
+    "x-vercel-cache": "HIT",
+    "x-vercel-id": "arn1::xcz6t-1797615578293-d3fadab59f85"
+  },
+  "robots": "User-Agent: *\nAllow: /\n\nSitemap: https://karolinakielar.com/sitemap.xml\n",
+  "sitemapLocs": [
+    "https://karolinakielar.com/",
+    "https://karolinakielar.com/work",
+    "https://karolinakielar.com/about",
+    "https://karolinakielar.com/karo-lab",
+    "https://karolinakielar.com/privacy",
+    "https://karolinakielar.com/work/chemence",
+    "https://karolinakielar.com/work/deer-design",
+    "https://karolinakielar.com/work/ft-alternatives",
+    "https://karolinakielar.com/work/ktis",
+    "https://karolinakielar.com/work/monsoon",
+    "https://karolinakielar.com/work/partners",
+    "https://karolinakielar.com/work/rapala",
+    "https://karolinakielar.com/work/zielony-parapet",
+    "https://karolinakielar.com/pl",
+    "https://karolinakielar.com/pl/work",
+    "https://karolinakielar.com/pl/about",
+    "https://karolinakielar.com/pl/karo-lab",
+    "https://karolinakielar.com/pl/privacy",
+    "https://karolinakielar.com/pl/work/chemence",
+    "https://karolinakielar.com/pl/work/deer-design",
+    "https://karolinakielar.com/pl/work/ft-alternatives",
+    "https://karolinakielar.com/pl/work/ktis",
+    "https://karolinakielar.com/pl/work/monsoon",
+    "https://karolinakielar.com/pl/work/partners",
+    "https://karolinakielar.com/pl/work/rapala",
+    "https://karolinakielar.com/pl/work/zielony-parapet"
+  ],
+  "sitemapHasHtml": false,
+  "notFoundStatus": 404,
+  "assets": [
+    {
+      "asset": "/assets/img/logos-strip.webp",
+      "status": 200,
+      "bytes": 43890,
+      "type": "image/webp",
+      "cache": "public, max-age=31536000, immutable"
+    },
+    {
+      "asset": "/assets/img/logos-strip-2000.webp",
+      "status": 200,
+      "bytes": 8258,
+      "type": "image/webp",
+      "cache": "public, max-age=31536000, immutable"
+    },
+    {
+      "asset": "/assets/img/og.jpg",
+      "status": 200,
+      "bytes": 113258,
+      "type": "image/jpeg",
+      "cache": "public, max-age=31536000, immutable"
+    },
+    {
+      "asset": "/assets/fonts/Manrope-var.woff",
+      "status": 200,
+      "bytes": 36140,
+      "type": "font/woff",
+      "cache": "public, max-age=31536000, immutable"
+    },
+    {
+      "asset": "/favicon.ico",
+      "status": 200,
+      "bytes": 6006,
+      "type": "image/vnd.microsoft.icon",
+      "cache": "public, max-age=86400"
+    },
+    {
+      "asset": "/assets/img/logos.svg",
+      "status": 404,
+      "bytes": 38526,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=31536000, immutable"
+    }
+  ],
+  "privacy": {
+    "enMentionsGithub": true,
+    "enMentionsVercel": false,
+    "plMentionsGithub": true,
+    "plMentionsVercel": false
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "case-rapala",
+  "url": "https://karolinakielar.com/work/rapala",
+  "violations": [],
+  "extras": {
+    "htmlLang": "en",
+    "headingCount": 9,
+    "headings": [
+      {
+        "t": "H1",
+        "text": "Rapala Travel Concierge"
+      },
+      {
+        "t": "H2",
+        "text": "ABOUT THE PROJECT"
+      },
+      {
+        "t": "H2",
+        "text": "MY APPROACH"
+      },
+      {
+        "t": "H2",
+        "text": "OUTCOME"
+      },
+      {
+        "t": "H3",
+        "text": "Discovery workshops"
+      },
+      {
+        "t": "H3",
+        "text": "Visual direction"
+      },
+      {
+        "t": "H3",
+        "text": "Site architecture"
+      },
+      {
+        "t": "H3",
+        "text": "UX/UI & WordPress"
+      },
+      {
+        "t": "H2",
+        "text": "Have a project in mind? Let’s make it happen."
+      }
+    ],
+    "issues": [],
+    "title": "Rapala — Karolina Kielar",
+    "cta": null
+  }
+}

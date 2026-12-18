@@ -1,0 +1,22 @@
+{
+  "measuredAt": "2026-12-18T17:46:00.000Z",
+  "url": "https://karolinakielar.com/",
+  "onLoadActiveElement": "BODY",
+  "visibleSkip": {
+    "text": "Skip",
+    "width": 63.86,
+    "height": 40,
+    "tabIndex": 0
+  },
+  "hiddenSsrSkipWidth": 0,
+  "firstTabs": [
+    "Skip to content",
+    "Karolina Kielar",
+    "EN",
+    "PL",
+    "Work",
+    "About me"
+  ],
+  "tabsUntilVisibleSkip": 39,
+  "note": "Intro nie ustawia focusu przy starcie. Widoczny przycisk Skip jest osiągalny klawiaturą, ale dopiero po kontrolkach strony pod overlayem."
+}

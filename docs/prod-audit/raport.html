@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <title>Walidacja produkcji — karolinakielar.com</title>
+  <style>
+    @page { size: A4; margin: 16mm 16mm 18mm 18mm; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: Arial, "Arial Unicode MS", Helvetica, sans-serif;
+      color: #1a1a1a;
+      font-size: 10.5pt;
+      line-height: 1.45;
+    }
+    h1 { font-size: 22pt; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
+    h2 { font-size: 13.5pt; margin: 22px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #1a1a1a; }
+    h3 { font-size: 11.5pt; margin: 14px 0 6px; }
+    p { margin: 0 0 8px; }
+    ul, ol { margin: 4px 0 10px; padding-left: 28px; }
+    ol { list-style-position: outside; }
+    li { padding-left: 4px; }
+    li { margin: 0 0 4px; }
+    .kicker { font-size: 9pt; letter-spacing: 0.12em; text-transform: uppercase; color: #666; margin-bottom: 8px; }
+    .meta { color: #444; font-size: 9.5pt; margin-bottom: 14px; }
+    .verdict {
+      border: 1.5px solid #1a1a1a;
+      padding: 12px 14px;
+      margin: 12px 0 8px;
+    }
+    .verdict strong { display: block; font-size: 12pt; margin-bottom: 4px; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: 9.4pt; }
+    th, td { border: 1px solid #ccc; padding: 5px 6px; text-align: left; vertical-align: top; }
+    th { background: #f3f3f3; font-weight: 700; }
+    td.num, th.num { text-align: right; white-space: nowrap; }
+    .ok { color: #0b6b32; font-weight: 700; }
+    .bad { color: #a32020; font-weight: 700; }
+    .mid { color: #8a5a00; font-weight: 700; }
+    .note { font-size: 9pt; color: #444; }
+    .small { font-size: 9pt; }
+    .keep { break-inside: avoid; }
+    footer.page { display: none; }
+  </style>
+</head>
+<body>
+  <p class="kicker">Raport walidacji produkcji</p>
+  <h1>karolinakielar.com po migracji na Next.js i Vercel</h1>
+  <p class="meta">
+    Pomiar: 18 grudnia 2026<br />
+    Adres: https://karolinakielar.com<br />
+    Wersja: gałąź <code>main</code>, commit <code>768e8ed</code><br />
+    Baseline: audyt legacy z 2 grudnia 2026, GitHub Pages, Lighthouse 12.4.0<br />
+    Ten pomiar: Lighthouse 13.7.0, Chrome for Testing 158, axe-core WCAG 2 A/AA, 2.1 AA i 2.2 AA
+  </p>
+
+  <div class="verdict">
+    <strong>Werdykt: produkcja działa i spełnia główne kryteria wydajności, dostępności i SEO. Jedno kryterium akceptacji zostaje otwarte.</strong>
+    Strona główna ma Performance 89 na mobile i 93 na desktopie, LCP 2,0 s i 1,3 s, Accessibility 100 i SEO 100.
+    Stare adresy z <code>.html</code> przekierowują na czyste URL-e.
+    Polityka prywatności nadal opisuje hosting jako GitHub Pages, a kryterium z audytu wymaga wskazania Vercel.
+  </div>
+
+  <h2>1. Zakres i metoda</h2>
+  <p>
+    Porównanie dotyczy żywej produkcji <code>https://karolinakielar.com</code> z baseline zapisanym w
+    <code>docs/legacy-audit.md</code> oraz plikach <code>docs/legacy-audit/</code>.
+    Wyniki z localhost nie wchodzą do tego zestawienia.
+  </p>
+  <ul>
+    <li>Lighthouse strony głównej: 3 przebiegi mobile i 3 przebiegi desktop. W tabelach jest mediana.</li>
+    <li>Mobile: throttling DevTools, viewport 412×823, tak jak w audycie z 2 grudnia.</li>
+    <li>Desktop: throttling simulate. Nowy pomiar używa desktopowego viewportu 1350×940. W pliku legacy desktop zapisano formFactor desktop, ale viewport i User-Agent wyglądają jak ustawienia mobile, więc zestawienie desktopowe jest kierunkowe.</li>
+    <li>Dodatkowo jeden przebieg mobile dla <code>/pl</code>, <code>/about</code>, <code>/work/rapala</code> i <code>/karo-lab</code>. Legacy mierzyło tylko stronę główną.</li>
+    <li>Wersja Lighthouse zmieniła się z 12.4.0 na 13.7.0. Różnice kilku punktów mogą wynikać także z wersji narzędzia.</li>
+    <li>Crawl 26 kanonicznych URL-i, przekierowania <code>.html</code>, <code>www</code>, HTTP, <code>/en</code> i <code>kk-strona.vercel.app</code>.</li>
+    <li>axe na 8 stronach po pominięciu intra, żeby mierzyć treść strony. Osobno sprawdzone intro, focus i klawiatura.</li>
+    <li>Nagłówki HTTP, TLS, SSL Labs, sitemap, robots, canonical, hreflang, JSON-LD i treść polityki prywatności.</li>
+  </ul>
+
+  <h2>2. Kryteria akceptacji z audytu legacy</h2>
+  <table>
+    <thead>
+      <tr><th>Kryterium</th><th>Wynik 18.12.2026</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>URL-e bez <code>.html</code></td>
+        <td>26 kanonicznych stron zwraca 200. Wszystkie sprawdzone adresy <code>.html</code> dają 308 na czysty URL i kończą się statusem 200. W HTML strony głównej nie ma linków <code>.html</code>.</td>
+        <td class="ok">Spełnione</td>
+      </tr>
+      <tr>
+        <td>Privacy = Vercel</td>
+        <td>Wersje EN i PL nadal piszą, że stronę hostuje GitHub, Inc. (GitHub Pages). Słowo Vercel nie pada. Faktyczny hosting to Vercel.</td>
+        <td class="bad">Niespełnione</td>
+      </tr>
+      <tr>
+        <td>Performance wyraźnie powyżej 78</td>
+        <td>Home mobile 89, home desktop 93. Podstrony mobile: about 83, case Rapala 82, KARO LAB 82.</td>
+        <td class="ok">Spełnione</td>
+      </tr>
+      <tr>
+        <td>LCP bliżej 2,5 s</td>
+        <td>Home mobile 2,0 s, wcześniej 4,0 s. Home desktop 1,3 s, wcześniej 2,9 s. Na about, case i KARO LAB LCP mobile wynosi 4,5–4,6 s.</td>
+        <td class="mid">Spełnione na home</td>
+      </tr>
+      <tr>
+        <td>A11y i SEO bez regresji</td>
+        <td>Home: Accessibility 94 → 100, SEO 100 → 100. axe: 0 naruszeń na 8 sprawdzonych stronach.</td>
+        <td class="ok">Spełnione</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. Lighthouse — strona główna</h2>
+  <p class="note">Legacy: 2.12.2026, jeden przebieg, Lighthouse 12.4.0. Produkcja: 18.12.2026, mediana z 3 przebiegów, Lighthouse 13.7.0.</p>
+
+  <h3>Mobile</h3>
+  <table>
+    <thead>
+      <tr><th>Metryka</th><th class="num">Legacy</th><th class="num">Produkcja</th><th>Zmiana</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Performance</td><td class="num">78</td><td class="num">89</td><td class="ok">+11</td></tr>
+      <tr><td>Accessibility</td><td class="num">94</td><td class="num">100</td><td class="ok">+6</td></tr>
+      <tr><td>Best Practices</td><td class="num">100</td><td class="num">100</td><td>bez zmian</td></tr>
+      <tr><td>SEO</td><td class="num">100</td><td class="num">100</td><td>bez zmian</td></tr>
+      <tr><td>FCP</td><td class="num">1,8 s</td><td class="num">2,0 s</td><td class="mid">+0,2 s</td></tr>
+      <tr><td>LCP</td><td class="num">4,0 s</td><td class="num">2,0 s</td><td class="ok">−2,0 s</td></tr>
+      <tr><td>TBT</td><td class="num">30 ms</td><td class="num">50 ms</td><td class="mid">+20 ms</td></tr>
+      <tr><td>CLS</td><td class="num">0</td><td class="num">0</td><td>bez zmian</td></tr>
+      <tr><td>Speed Index</td><td class="num">8,6 s</td><td class="num">10,0 s</td><td class="mid">+1,4 s</td></tr>
+      <tr><td>TTI</td><td class="num">2,4 s</td><td class="num">4,0 s</td><td class="mid">+1,6 s</td></tr>
+      <tr><td>Waga strony</td><td class="num">774 KiB</td><td class="num">388 KiB</td><td class="ok">−386 KiB</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Trzy przebiegi mobile dały Performance 89, 89 i 89 oraz LCP 2,0 s. Element LCP to obraz
+    <code>karolab-hero.webp</code>. Lighthouse wskazuje brak <code>fetchpriority=high</code> przy tym obrazie.
+    Speed Index 10,0 s pokrywa się z animacją intro, która trwa około 4,9 s i zasłania stronę przy pierwszej wizycie.
+    Ta sama animacja była na stronie legacy, gdzie Speed Index wynosił 8,6 s.
+  </p>
+
+  <h3>Desktop</h3>
+  <table>
+    <thead>
+      <tr><th>Metryka</th><th class="num">Legacy</th><th class="num">Produkcja</th><th>Zmiana</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Performance</td><td class="num">81</td><td class="num">93</td><td class="ok">+12</td></tr>
+      <tr><td>Accessibility</td><td class="num">94</td><td class="num">100</td><td class="ok">+6</td></tr>
+      <tr><td>Best Practices</td><td class="num">100</td><td class="num">100</td><td>bez zmian</td></tr>
+      <tr><td>SEO</td><td class="num">100</td><td class="num">100</td><td>bez zmian</td></tr>
+      <tr><td>FCP</td><td class="num">1,2 s</td><td class="num">1,3 s</td><td class="mid">+0,1 s</td></tr>
+      <tr><td>LCP</td><td class="num">2,9 s</td><td class="num">1,3 s</td><td class="ok">−1,6 s</td></tr>
+      <tr><td>TBT</td><td class="num">0 ms</td><td class="num">20 ms</td><td class="mid">+20 ms</td></tr>
+      <tr><td>CLS</td><td class="num">0</td><td class="num">0</td><td>bez zmian</td></tr>
+      <tr><td>Speed Index</td><td class="num">1,3 s</td><td class="num">1,3 s</td><td>bez zmian</td></tr>
+      <tr><td>TTI</td><td class="num">2,9 s</td><td class="num">3,0 s</td><td class="mid">+0,1 s</td></tr>
+      <tr><td>Waga strony</td><td class="num">774 KiB</td><td class="num">459 KiB</td><td class="ok">−315 KiB</td></tr>
+    </tbody>
+  </table>
+  <p>Trzy przebiegi desktop dały Performance 93, 93 i 93. Element LCP to nagłówek H1.</p>
+
+  <h2>4. Lighthouse — pozostałe strony, mobile</h2>
+  <p class="note">Jeden przebieg na stronę. Legacy nie mierzyło tych URL-i, więc to pomiar stanu obecnego.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Strona</th><th class="num">Perf</th><th class="num">A11y</th><th class="num">SEO</th>
+        <th class="num">LCP</th><th class="num">CLS</th><th class="num">TBT</th><th class="num">SI</th><th class="num">Waga</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>/pl</td><td class="num">89</td><td class="num">100</td><td class="num">100</td><td class="num">2,0 s</td><td class="num">0</td><td class="num">60 ms</td><td class="num">10,0 s</td><td class="num">375 KiB</td></tr>
+      <tr><td>/about</td><td class="num">83</td><td class="num">100</td><td class="num">100</td><td class="num">4,5 s</td><td class="num">0</td><td class="num">50 ms</td><td class="num">2,8 s</td><td class="num">301 KiB</td></tr>
+      <tr><td>/work/rapala</td><td class="num">82</td><td class="num">100</td><td class="num">100</td><td class="num">4,6 s</td><td class="num">0</td><td class="num">50 ms</td><td class="num">2,9 s</td><td class="num">278 KiB</td></tr>
+      <tr><td>/karo-lab</td><td class="num">82</td><td class="num">100</td><td class="num">100</td><td class="num">4,6 s</td><td class="num">0</td><td class="num">40 ms</td><td class="num">2,9 s</td><td class="num">361 KiB</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Na <code>/about</code> LCP to akapit <code>story__lead</code>, a opóźnienie renderu wynosi około 3,8 s.
+    Na case Rapala LCP to obraz hero, z opóźnieniem renderu około 2,9 s.
+    Na KARO LAB LCP to <code>lab-stack.webp</code>, z opóźnieniem renderu około 2,5 s.
+    Te opóźnienia pokrywają się z animacjami <code>.reveal</code>, które startują od <code>opacity: 0</code>.
+    Performance tych stron zostaje powyżej 78, a LCP zostaje w okolicy starego wyniku strony głównej.
+  </p>
+
+  <h2>5. Co zostało poprawione</h2>
+  <ol>
+    <li>Hosting przeszedł ze statycznego HTML na GitHub Pages na aplikację Next.js na Vercel. Produkcja buduje się z gałęzi <code>main</code>.</li>
+    <li>Domena kanoniczna to <code>https://karolinakielar.com</code>. Rekord A wskazuje <code>216.198.79.1</code>, a <code>www</code> wskazuje Vercel DNS.</li>
+    <li><code>https://www.karolinakielar.com/</code> przekierowuje kodem 301 na apex.</li>
+    <li><code>http://karolinakielar.com/</code> przekierowuje kodem 308 na HTTPS.</li>
+    <li><code>https://kk-strona.vercel.app/</code> przekierowuje kodem 308 na <code>https://karolinakielar.com/</code>.</li>
+    <li>GitHub Pages jest wyłączone. Repozytorium ma <code>has_pages: false</code>. Historia Deployments na GitHubie zostaje jako archiwum i nie serwuje strony.</li>
+    <li>Adresy są czyste: <code>/about</code>, <code>/work/rapala</code>, <code>/pl/about</code>. Stare pliki <code>.html</code> dostają trwałe przekierowanie 308 i kończą na właściwej stronie ze statusem 200.</li>
+    <li>Wewnętrzny prefiks <code>/en</code> przekierowuje na publiczny adres bez prefiksu.</li>
+    <li>Performance strony głównej wzrósł z 78 do 89 na mobile i z 81 do 93 na desktopie.</li>
+    <li>LCP strony głównej spadł z 4,0 s do 2,0 s na mobile i z 2,9 s do 1,3 s na desktopie.</li>
+    <li>Waga strony głównej spadła z około 774 KiB do 388 KiB na mobile i 459 KiB na desktopie.</li>
+    <li>Stary <code>logos.svg</code> ważył około 364 KB. Obecny pasek logo to WebP: 8,3 KB w wersji mniejszej i 43,9 KB w wersji szerszej. Stary plik SVG zwraca 404 i nie jest już linkowany.</li>
+    <li>Zasoby w <code>/assets/</code> mają cache <code>public, max-age=31536000, immutable</code>.</li>
+    <li>Accessibility strony głównej wzrosło z 94 do 100. Z audytu Lighthouse zniknęły błędy <code>color-contrast</code> i <code>heading-order</code>.</li>
+    <li>Kontrast przycisku „Try KARO LAB.” wynosi 5,07:1. W audycie legacy było 3,58:1, poniżej progu WCAG AA 4,5:1. Kolory: biały tekst na <code>rgb(194, 69, 0)</code>.</li>
+    <li>Hierarchia nagłówków zaczyna się od H1 i schodzi przez H2 do H3. Na 8 sprawdzonych stronach axe nie zgłosił naruszeń WCAG 2 A/AA, 2.1 AA ani 2.2 AA.</li>
+    <li>Na starcie strony intro nie ustawia focusu na przycisku Skip. Aktywnym elementem jest <code>BODY</code>. Skip zostaje zwykłym przyciskiem w kolejności Tab.</li>
+    <li>SEO zachowało wynik 100 i dostało brakujące elementy: JSON-LD Person, WebSite i ProfessionalService na stronie głównej oraz BreadcrumbList na case study.</li>
+    <li>Każda z 26 stron ma canonical, <code>hreflang</code> dla <code>en</code>, <code>pl</code> i <code>x-default</code>, właściwy <code>lang</code> oraz tytuł.</li>
+    <li>Jest <code>twitter:card</code> = <code>summary_large_image</code>. Sitemap zawiera 26 adresów bez <code>.html</code>. robots.txt pozwala na indeksowanie i wskazuje sitemapę.</li>
+    <li>Nieistniejący adres zwraca HTTP 404.</li>
+    <li>Doszły nagłówki bezpieczeństwa: HSTS <code>max-age=63072000</code>, <code>X-Content-Type-Options: nosniff</code>, <code>X-Frame-Options: SAMEORIGIN</code>, <code>Referrer-Policy: strict-origin-when-cross-origin</code> i <code>Permissions-Policy</code>. Nagłówek <code>X-Powered-By</code> jest wyłączony.</li>
+    <li>SSL Labs ocenia domenę na A+. W audycie legacy było B. Certyfikat wystawił Let’s Encrypt, ważny od 18.12.2026 do 18.03.2027. Działają TLS 1.2 i TLS 1.3. HSTS jest obecny.</li>
+    <li>Zachowane zostały rzeczy, które w starym audycie były dobre: treści EN i PL, skip link, reduced motion, lokalne fonty, Umami bez cookies, Open Graph i działające linki wewnętrzne.</li>
+  </ol>
+
+  <h2>6. Crawl, przekierowania i hosting</h2>
+  <table>
+    <thead><tr><th>Sprawdzenie</th><th>Wynik</th></tr></thead>
+    <tbody>
+      <tr><td>Kanoniczne strony EN i PL, w tym 8 case studies</td><td class="ok">26/26 × HTTP 200</td></tr>
+      <tr><td>Stare URL-e <code>.html</code> ze starego crawla</td><td class="ok">308, potem 200 na czystym adresie</td></tr>
+      <tr><td>Linki wewnętrzne z 8 stron</td><td class="ok">48 unikalnych adresów kończy się statusem 200. <code>/pl/</code> przekierowuje na <code>/pl</code>.</td></tr>
+      <tr><td>Odpowiedź HTML</td><td><code>server: Vercel</code>, <code>x-matched-path: /en</code> dla strony głównej</td></tr>
+      <tr><td>DNS</td><td>NSONE / Netlify. Apex A <code>216.198.79.1</code>. WWW CNAME <code>ee0159b574a4a1d0.vercel-dns-017.com</code>.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>7. Dostępność — szczegóły</h2>
+  <ul>
+    <li>axe: home EN, home PL, about, work, case Rapala, KARO LAB, privacy EN i privacy PL — 0 naruszeń.</li>
+    <li>Na każdej z tych stron jest H1, skip link i poprawny <code>lang</code>. Kontrola kolejności nagłówków nie znalazła skoku poziomu.</li>
+    <li>Intro przy pierwszej wizycie jest widoczne. Przycisk Skip ma rozmiar około 64×40 px i <code>tabIndex 0</code>. Focus po załadowaniu zostaje na <code>BODY</code>.</li>
+    <li>Dialog intro nie zamyka focusu w sobie. Pierwszy Tab trafia w „Skip to content”, a widoczny przycisk Skip pojawia się dopiero po przejściu kontrolek strony pod overlayem, w tym pomiarze po 39. Tab. Escape zamyka intro. To zostaje jako uwaga dostępnościowa.</li>
+  </ul>
+
+  <h2>8. Co zostaje otwarte</h2>
+  <ol>
+    <li><strong>Polityka prywatności.</strong> EN i PL nadal podają GitHub Pages jako hosting i GitHub, Inc. jako odbiorcę danych. Kryterium akceptacji wymaga opisu hostingu Vercel. DNS nadal obsługuje Netlify, więc ta część opisu może zostać, jeśli rekordy dalej tam są.</li>
+    <li><strong>Speed Index strony głównej na mobile: 10,0 s</strong> przy legacy 8,6 s. Przyczyna po stronie obecnego pomiaru to pełnoekranowe intro przy pierwszej wizycie.</li>
+    <li><strong>LCP podstron na mobile: 4,5–4,6 s</strong> na about, case Rapala i KARO LAB. Performance tych stron wynosi 82–83.</li>
+    <li><strong>Drobne przesunięcia metryk home mobile:</strong> FCP 1,8 s → 2,0 s, TBT 30 ms → 50 ms, TTI 2,4 s → 4,0 s. CLS zostaje 0.</li>
+    <li><strong>Intro i klawiatura:</strong> Skip nie dostaje focusu przy starcie, ale modal nie zatrzymuje kolejności Tab.</li>
+    <li><strong>HSTS</strong> jest ustawiony, bez <code>includeSubDomains</code> i bez preload. SSL Labs i tak daje A+.</li>
+    <li><strong>Content-Security-Policy</strong> nie jest ustawiony. Audyt legacy tego nie wymagał.</li>
+    <li>Obraz LCP strony głównej na mobile nie ma <code>fetchpriority=high</code>.</li>
+  </ol>
+
+  <h2>9. Pliki źródłowe pomiaru</h2>
+  <ul class="small">
+    <li>Baseline: <code>docs/legacy-audit.md</code>, <code>docs/legacy-audit/lh-mobile.json</code>, <code>docs/legacy-audit/lh-desktop.json</code>, <code>docs/legacy-audit/link-crawl.txt</code></li>
+    <li>Ten pomiar: <code>docs/prod-audit/summary.json</code> oraz raporty Lighthouse, axe, crawl i nagłówków w <code>docs/prod-audit/</code></li>
+    <li>Skrypt pomiaru: <code>scripts/audit-prod.mjs</code></li>
+  </ul>
+  <p class="note">
+    Raport opisuje stan produkcji z 18 grudnia 2026, około 18:40 czasu polskiego.
+    Liczby Lighthouse są laboratoryjne i mogą się różnić od PageSpeed Insights oraz od wizyty na konkretnym telefonie.
+  </p>
+</body>
+</html>

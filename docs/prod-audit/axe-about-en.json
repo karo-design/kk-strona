@@ -1,0 +1,62 @@
+{
+  "id": "about-en",
+  "url": "https://karolinakielar.com/about",
+  "violations": [],
+  "extras": {
+    "htmlLang": "en",
+    "headingCount": 15,
+    "headings": [
+      {
+        "t": "H1",
+        "text": "About Karolina Kielar"
+      },
+      {
+        "t": "H2",
+        "text": "UI/UX Design"
+      },
+      {
+        "t": "H2",
+        "text": "Graphic Design"
+      },
+      {
+        "t": "H2",
+        "text": "Content Creation"
+      },
+      {
+        "t": "H2",
+        "text": "Every project"
+      },
+      {
+        "t": "H2",
+        "text": "Still have a question?"
+      },
+      {
+        "t": "H3",
+        "text": "What do you design?"
+      },
+      {
+        "t": "H3",
+        "text": "Can you build the website too?"
+      },
+      {
+        "t": "H3",
+        "text": "Which industries have you worked in?"
+      },
+      {
+        "t": "H3",
+        "text": "Where are you based?"
+      },
+      {
+        "t": "H3",
+        "text": "How do we start?"
+      },
+      {
+        "t": "H3",
+        "text": "Experience in design"
+      }
+    ],
+    "issues": [],
+    "title": "About — Karolina Kielar",
+    "cta": null
+  }
+}

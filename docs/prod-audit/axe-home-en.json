@@ -1,0 +1,67 @@
+{
+  "id": "home-en",
+  "url": "https://karolinakielar.com/",
+  "violations": [],
+  "extras": {
+    "htmlLang": "en",
+    "headingCount": 22,
+    "headings": [
+      {
+        "t": "H1",
+        "text": "The designer for brands that don’t do boring."
+      },
+      {
+        "t": "H2",
+        "text": "Give your image a little motion."
+      },
+      {
+        "t": "H2",
+        "text": "Selected work"
+      },
+      {
+        "t": "H2",
+        "text": "Curious about my approach?"
+      },
+      {
+        "t": "H2",
+        "text": "My services"
+      },
+      {
+        "t": "H3",
+        "text": "UI/UX Design"
+      },
+      {
+        "t": "H3",
+        "text": "Graphic Design"
+      },
+      {
+        "t": "H3",
+        "text": "Content Creation"
+      },
+      {
+        "t": "H2",
+        "text": "A clear process, from call to handoff"
+      },
+      {
+        "t": "H3",
+        "text": "Discovery & Research"
+      },
+      {
+        "t": "H3",
+        "text": "Strategy & Structure"
+      },
+      {
+        "t": "H3",
+        "text": "UX & Wireframes"
+      }
+    ],
+    "issues": [],
+    "title": "Karolina Kielar — UI/UX & Graphic Designer",
+    "cta": {
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(194, 69, 0)",
+      "text": "Try KARO LAB.",
+      "contrast": 5.07
+    }
+  }
+}

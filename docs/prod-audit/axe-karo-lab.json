@@ -1,0 +1,62 @@
+{
+  "id": "karo-lab",
+  "url": "https://karolinakielar.com/karo-lab",
+  "violations": [],
+  "extras": {
+    "htmlLang": "en",
+    "headingCount": 12,
+    "headings": [
+      {
+        "t": "H1",
+        "text": "KARO LAB"
+      },
+      {
+        "t": "H2",
+        "text": "Try KARO LAB."
+      },
+      {
+        "t": "H2",
+        "text": "From idea to working product."
+      },
+      {
+        "t": "H2",
+        "text": "AI helps me work smarter."
+      },
+      {
+        "t": "H3",
+        "text": "Research"
+      },
+      {
+        "t": "H3",
+        "text": "Moodboards & concepts"
+      },
+      {
+        "t": "H3",
+        "text": "UX/UI exploration"
+      },
+      {
+        "t": "H3",
+        "text": "Visual creation"
+      },
+      {
+        "t": "H3",
+        "text": "Prototyping"
+      },
+      {
+        "t": "H3",
+        "text": "Vibe coding"
+      },
+      {
+        "t": "H2",
+        "text": "Good ideas deserve to go further."
+      },
+      {
+        "t": "H2",
+        "text": "Make your image move."
+      }
+    ],
+    "issues": [],
+    "title": "KARO LAB — Karolina Kielar",
+    "cta": null
+  }
+}

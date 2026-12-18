@@ -1,0 +1,54 @@
+{
+  "id": "work-en",
+  "url": "https://karolinakielar.com/work",
+  "violations": [],
+  "extras": {
+    "htmlLang": "en",
+    "headingCount": 10,
+    "headings": [
+      {
+        "t": "H1",
+        "text": "Work"
+      },
+      {
+        "t": "H2",
+        "text": "FT Alternatives"
+      },
+      {
+        "t": "H2",
+        "text": "Monsoon"
+      },
+      {
+        "t": "H2",
+        "text": "Rapala"
+      },
+      {
+        "t": "H2",
+        "text": "Deer Design"
+      },
+      {
+        "t": "H2",
+        "text": "&Partners"
+      },
+      {
+        "t": "H2",
+        "text": "Chemence Medical"
+      },
+      {
+        "t": "H2",
+        "text": "KTIS"
+      },
+      {
+        "t": "H2",
+        "text": "Zielony Parapet"
+      },
+      {
+        "t": "H2",
+        "text": "Have a project in mind? Let’s make it happen."
+      }
+    ],
+    "issues": [],
+    "title": "Work — Karolina Kielar",
+    "cta": null
+  }
+}

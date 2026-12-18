@@ -1,0 +1,67 @@
+{
+  "id": "home-pl",
+  "url": "https://karolinakielar.com/pl",
+  "violations": [],
+  "extras": {
+    "htmlLang": "pl",
+    "headingCount": 22,
+    "headings": [
+      {
+        "t": "H1",
+        "text": "Tworzę dla marek, które nie boją się wyróżniać."
+      },
+      {
+        "t": "H2",
+        "text": "Nadaj swojemu zdjęciu odrobinę ruchu."
+      },
+      {
+        "t": "H2",
+        "text": "Wybrane projekty"
+      },
+      {
+        "t": "H2",
+        "text": "Ciekawi Cię, jak pracuję?"
+      },
+      {
+        "t": "H2",
+        "text": "Moje usługi"
+      },
+      {
+        "t": "H3",
+        "text": "UI/UX Design"
+      },
+      {
+        "t": "H3",
+        "text": "Projektowanie graficzne"
+      },
+      {
+        "t": "H3",
+        "text": "Tworzenie treści"
+      },
+      {
+        "t": "H2",
+        "text": "6 kroków do udanego projektu"
+      },
+      {
+        "t": "H3",
+        "text": "Poznanie projektu"
+      },
+      {
+        "t": "H3",
+        "text": "Strategia i struktura"
+      },
+      {
+        "t": "H3",
+        "text": "UX i makiety"
+      }
+    ],
+    "issues": [],
+    "title": "Karolina Kielar — projektantka UI/UX i grafiki",
+    "cta": {
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(194, 69, 0)",
+      "text": "Wypróbuj KARO LAB.",
+      "contrast": 5.07
+    }
+  }
+}

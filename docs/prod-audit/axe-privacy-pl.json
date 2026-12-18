@@ -1,0 +1,54 @@
+{
+  "id": "privacy-pl",
+  "url": "https://karolinakielar.com/pl/privacy",
+  "violations": [],
+  "extras": {
+    "htmlLang": "pl",
+    "headingCount": 10,
+    "headings": [
+      {
+        "t": "H1",
+        "text": "Polityka prywatności"
+      },
+      {
+        "t": "H2",
+        "text": "Kto odpowiada"
+      },
+      {
+        "t": "H2",
+        "text": "Jakie dane przetwarzam"
+      },
+      {
+        "t": "H2",
+        "text": "Po co i na jakiej podstawie"
+      },
+      {
+        "t": "H2",
+        "text": "Jak długo i kto je otrzymuje"
+      },
+      {
+        "t": "H2",
+        "text": "Cookies"
+      },
+      {
+        "t": "H3",
+        "text": "Niezbędne"
+      },
+      {
+        "t": "H3",
+        "text": "Analityczne"
+      },
+      {
+        "t": "H3",
+        "text": "Marketing"
+      },
+      {
+        "t": "H2",
+        "text": "Twoje prawa"
+      }
+    ],
+    "issues": [],
+    "title": "Prywatność i cookies — Karolina Kielar",
+    "cta": null
+  }
+}

@@ -1,0 +1,514 @@
+[
+  {
+    "url": "https://karolinakielar.com/",
+    "status": 200,
+    "title": "Karolina Kielar — UI/UX &amp; Graphic Designer",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com",
+    "hreflang": [
+      "en=https://karolinakielar.com",
+      "pl=https://karolinakielar.com/pl",
+      "x-default=https://karolinakielar.com"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/about",
+    "status": 200,
+    "title": "About — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/about",
+    "hreflang": [
+      "en=https://karolinakielar.com/about",
+      "pl=https://karolinakielar.com/pl/about",
+      "x-default=https://karolinakielar.com/about"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "FAQPage"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/work",
+    "status": 200,
+    "title": "Work — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/work",
+    "hreflang": [
+      "en=https://karolinakielar.com/work",
+      "pl=https://karolinakielar.com/pl/work",
+      "x-default=https://karolinakielar.com/work"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/karo-lab",
+    "status": 200,
+    "title": "KARO LAB — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/karo-lab",
+    "hreflang": [
+      "en=https://karolinakielar.com/karo-lab",
+      "pl=https://karolinakielar.com/pl/karo-lab",
+      "x-default=https://karolinakielar.com/karo-lab"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/privacy",
+    "status": 200,
+    "title": "Privacy &amp; Cookies — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/privacy",
+    "hreflang": [
+      "en=https://karolinakielar.com/privacy",
+      "pl=https://karolinakielar.com/pl/privacy",
+      "x-default=https://karolinakielar.com/privacy"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl",
+    "status": 200,
+    "title": "Karolina Kielar — projektantka UI/UX i grafiki",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl",
+    "hreflang": [
+      "en=https://karolinakielar.com",
+      "pl=https://karolinakielar.com/pl",
+      "x-default=https://karolinakielar.com"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/about",
+    "status": 200,
+    "title": "O mnie — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/about",
+    "hreflang": [
+      "en=https://karolinakielar.com/about",
+      "pl=https://karolinakielar.com/pl/about",
+      "x-default=https://karolinakielar.com/about"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "FAQPage"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work",
+    "status": 200,
+    "title": "Projekty — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/work",
+    "hreflang": [
+      "en=https://karolinakielar.com/work",
+      "pl=https://karolinakielar.com/pl/work",
+      "x-default=https://karolinakielar.com/work"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/karo-lab",
+    "status": 200,
+    "title": "KARO LAB — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/karo-lab",
+    "hreflang": [
+      "en=https://karolinakielar.com/karo-lab",
+      "pl=https://karolinakielar.com/pl/karo-lab",
+      "x-default=https://karolinakielar.com/karo-lab"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/privacy",
+    "status": 200,
+    "title": "Prywatność i cookies — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/privacy",
+    "hreflang": [
+      "en=https://karolinakielar.com/privacy",
+      "pl=https://karolinakielar.com/pl/privacy",
+      "x-default=https://karolinakielar.com/privacy"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/work/chemence",
+    "status": 200,
+    "title": "Chemence Medical — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/work/chemence",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/chemence",
+      "pl=https://karolinakielar.com/pl/work/chemence",
+      "x-default=https://karolinakielar.com/work/chemence"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/chemence",
+    "status": 200,
+    "title": "Chemence Medical — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/work/chemence",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/chemence",
+      "pl=https://karolinakielar.com/pl/work/chemence",
+      "x-default=https://karolinakielar.com/work/chemence"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/work/deer-design",
+    "status": 200,
+    "title": "Deer Design — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/work/deer-design",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/deer-design",
+      "pl=https://karolinakielar.com/pl/work/deer-design",
+      "x-default=https://karolinakielar.com/work/deer-design"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/deer-design",
+    "status": 200,
+    "title": "Deer Design — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/work/deer-design",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/deer-design",
+      "pl=https://karolinakielar.com/pl/work/deer-design",
+      "x-default=https://karolinakielar.com/work/deer-design"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/work/ft-alternatives",
+    "status": 200,
+    "title": "Alternatives by Franklin Templeton — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/work/ft-alternatives",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/ft-alternatives",
+      "pl=https://karolinakielar.com/pl/work/ft-alternatives",
+      "x-default=https://karolinakielar.com/work/ft-alternatives"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/ft-alternatives",
+    "status": 200,
+    "title": "Alternatives by Franklin Templeton — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/work/ft-alternatives",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/ft-alternatives",
+      "pl=https://karolinakielar.com/pl/work/ft-alternatives",
+      "x-default=https://karolinakielar.com/work/ft-alternatives"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/work/ktis",
+    "status": 200,
+    "title": "KTIS — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/work/ktis",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/ktis",
+      "pl=https://karolinakielar.com/pl/work/ktis",
+      "x-default=https://karolinakielar.com/work/ktis"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/ktis",
+    "status": 200,
+    "title": "KTIS — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/work/ktis",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/ktis",
+      "pl=https://karolinakielar.com/pl/work/ktis",
+      "x-default=https://karolinakielar.com/work/ktis"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/work/monsoon",
+    "status": 200,
+    "title": "MONSOON — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/work/monsoon",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/monsoon",
+      "pl=https://karolinakielar.com/pl/work/monsoon",
+      "x-default=https://karolinakielar.com/work/monsoon"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/monsoon",
+    "status": 200,
+    "title": "MONSOON — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/work/monsoon",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/monsoon",
+      "pl=https://karolinakielar.com/pl/work/monsoon",
+      "x-default=https://karolinakielar.com/work/monsoon"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/work/partners",
+    "status": 200,
+    "title": "&amp;Partners — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/work/partners",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/partners",
+      "pl=https://karolinakielar.com/pl/work/partners",
+      "x-default=https://karolinakielar.com/work/partners"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/partners",
+    "status": 200,
+    "title": "&amp;Partners — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/work/partners",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/partners",
+      "pl=https://karolinakielar.com/pl/work/partners",
+      "x-default=https://karolinakielar.com/work/partners"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/work/rapala",
+    "status": 200,
+    "title": "Rapala — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/work/rapala",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/rapala",
+      "pl=https://karolinakielar.com/pl/work/rapala",
+      "x-default=https://karolinakielar.com/work/rapala"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/rapala",
+    "status": 200,
+    "title": "Rapala — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/work/rapala",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/rapala",
+      "pl=https://karolinakielar.com/pl/work/rapala",
+      "x-default=https://karolinakielar.com/work/rapala"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/work/zielony-parapet",
+    "status": 200,
+    "title": "Zielony Parapet — Karolina Kielar",
+    "lang": "en",
+    "canonical": "https://karolinakielar.com/work/zielony-parapet",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/zielony-parapet",
+      "pl=https://karolinakielar.com/pl/work/zielony-parapet",
+      "x-default=https://karolinakielar.com/work/zielony-parapet"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/zielony-parapet",
+    "status": 200,
+    "title": "Zielony Parapet — Karolina Kielar",
+    "lang": "pl",
+    "canonical": "https://karolinakielar.com/pl/work/zielony-parapet",
+    "hreflang": [
+      "en=https://karolinakielar.com/work/zielony-parapet",
+      "pl=https://karolinakielar.com/pl/work/zielony-parapet",
+      "x-default=https://karolinakielar.com/work/zielony-parapet"
+    ],
+    "jsonLd": [
+      "Person",
+      "WebSite",
+      "ProfessionalService",
+      "BreadcrumbList"
+    ],
+    "htmlLinks": [],
+    "server": "Vercel"
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "url": "https://www.karolinakielar.com/",
+    "status": 301,
+    "location": "https://karolinakielar.com/",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/"
+  },
+  {
+    "url": "http://karolinakielar.com/",
+    "status": 308,
+    "location": "https://karolinakielar.com/",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/"
+  },
+  {
+    "url": "https://kk-strona.vercel.app/",
+    "status": 308,
+    "location": "https://karolinakielar.com/",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/"
+  },
+  {
+    "url": "https://karolinakielar.com/en",
+    "status": 308,
+    "location": "/",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/"
+  },
+  {
+    "url": "https://karolinakielar.com/en/about",
+    "status": 308,
+    "location": "/about",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/about"
+  },
+  {
+    "url": "https://karolinakielar.com/en/work/rapala",
+    "status": 308,
+    "location": "/work/rapala",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/work/rapala"
+  },
+  {
+    "url": "https://karolinakielar.com/index.html",
+    "status": 308,
+    "location": "/",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/"
+  },
+  {
+    "url": "https://karolinakielar.com/about.html",
+    "status": 308,
+    "location": "/about",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/about"
+  },
+  {
+    "url": "https://karolinakielar.com/work.html",
+    "status": 308,
+    "location": "/work",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/work"
+  },
+  {
+    "url": "https://karolinakielar.com/karo-lab.html",
+    "status": 308,
+    "location": "/karo-lab",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/karo-lab"
+  },
+  {
+    "url": "https://karolinakielar.com/privacy.html",
+    "status": 308,
+    "location": "/privacy",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/privacy"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/index.html",
+    "status": 308,
+    "location": "/pl",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/about.html",
+    "status": 308,
+    "location": "/pl/about",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/about"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work.html",
+    "status": 308,
+    "location": "/pl/work",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/work"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/karo-lab.html",
+    "status": 308,
+    "location": "/pl/karo-lab",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/karo-lab"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/privacy.html",
+    "status": 308,
+    "location": "/pl/privacy",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/privacy"
+  },
+  {
+    "url": "https://karolinakielar.com/work/chemence.html",
+    "status": 308,
+    "location": "/work/chemence",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/work/chemence"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/chemence.html",
+    "status": 308,
+    "location": "/pl/work/chemence",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/work/chemence"
+  },
+  {
+    "url": "https://karolinakielar.com/work/deer-design.html",
+    "status": 308,
+    "location": "/work/deer-design",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/work/deer-design"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/deer-design.html",
+    "status": 308,
+    "location": "/pl/work/deer-design",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/work/deer-design"
+  },
+  {
+    "url": "https://karolinakielar.com/work/ft-alternatives.html",
+    "status": 308,
+    "location": "/work/ft-alternatives",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/work/ft-alternatives"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/ft-alternatives.html",
+    "status": 308,
+    "location": "/pl/work/ft-alternatives",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/work/ft-alternatives"
+  },
+  {
+    "url": "https://karolinakielar.com/work/ktis.html",
+    "status": 308,
+    "location": "/work/ktis",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/work/ktis"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/ktis.html",
+    "status": 308,
+    "location": "/pl/work/ktis",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/work/ktis"
+  },
+  {
+    "url": "https://karolinakielar.com/work/monsoon.html",
+    "status": 308,
+    "location": "/work/monsoon",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/work/monsoon"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/monsoon.html",
+    "status": 308,
+    "location": "/pl/work/monsoon",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/work/monsoon"
+  },
+  {
+    "url": "https://karolinakielar.com/work/partners.html",
+    "status": 308,
+    "location": "/work/partners",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/work/partners"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/partners.html",
+    "status": 308,
+    "location": "/pl/work/partners",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/work/partners"
+  },
+  {
+    "url": "https://karolinakielar.com/work/rapala.html",
+    "status": 308,
+    "location": "/work/rapala",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/work/rapala"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/rapala.html",
+    "status": 308,
+    "location": "/pl/work/rapala",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/work/rapala"
+  },
+  {
+    "url": "https://karolinakielar.com/work/zielony-parapet.html",
+    "status": 308,
+    "location": "/work/zielony-parapet",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/work/zielony-parapet"
+  },
+  {
+    "url": "https://karolinakielar.com/pl/work/zielony-parapet.html",
+    "status": 308,
+    "location": "/pl/work/zielony-parapet",
+    "finalStatus": 200,
+    "finalUrl": "https://karolinakielar.com/pl/work/zielony-parapet"
+  }
+]

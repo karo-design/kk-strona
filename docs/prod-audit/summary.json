@@ -1,0 +1,2839 @@
+{
+  "generatedAt": "2026-12-18T17:43:03.949Z",
+  "startedAt": "2026-12-18T17:39:38.094Z",
+  "base": "https://karolinakielar.com",
+  "git": "768e8ed",
+  "lighthouseVersion": "13.7.0",
+  "chrome": "Google Chrome for Testing 158.0.8127.91",
+  "seo": {
+    "headers": {
+      "access-control-allow-origin": "*",
+      "age": "255",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-disposition": "inline",
+      "content-encoding": "br",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Fri, 18 Dec 2026 17:39:38 GMT",
+      "etag": "W/\"4269fe27b350b2f1faf1d5786d14fdcf\"",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Vercel",
+      "strict-transport-security": "max-age=63072000",
+      "transfer-encoding": "chunked",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-matched-path": "/en",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-stale-time": "300",
+      "x-vercel-cache": "HIT",
+      "x-vercel-id": "arn1::xcz6t-1797615578293-d3fadab59f85"
+    },
+    "robots": "User-Agent: *\nAllow: /\n\nSitemap: https://karolinakielar.com/sitemap.xml\n",
+    "sitemapLocs": [
+      "https://karolinakielar.com/",
+      "https://karolinakielar.com/work",
+      "https://karolinakielar.com/about",
+      "https://karolinakielar.com/karo-lab",
+      "https://karolinakielar.com/privacy",
+      "https://karolinakielar.com/work/chemence",
+      "https://karolinakielar.com/work/deer-design",
+      "https://karolinakielar.com/work/ft-alternatives",
+      "https://karolinakielar.com/work/ktis",
+      "https://karolinakielar.com/work/monsoon",
+      "https://karolinakielar.com/work/partners",
+      "https://karolinakielar.com/work/rapala",
+      "https://karolinakielar.com/work/zielony-parapet",
+      "https://karolinakielar.com/pl",
+      "https://karolinakielar.com/pl/work",
+      "https://karolinakielar.com/pl/about",
+      "https://karolinakielar.com/pl/karo-lab",
+      "https://karolinakielar.com/pl/privacy",
+      "https://karolinakielar.com/pl/work/chemence",
+      "https://karolinakielar.com/pl/work/deer-design",
+      "https://karolinakielar.com/pl/work/ft-alternatives",
+      "https://karolinakielar.com/pl/work/ktis",
+      "https://karolinakielar.com/pl/work/monsoon",
+      "https://karolinakielar.com/pl/work/partners",
+      "https://karolinakielar.com/pl/work/rapala",
+      "https://karolinakielar.com/pl/work/zielony-parapet"
+    ],
+    "sitemapHasHtml": false,
+    "notFoundStatus": 404,
+    "assets": [
+      {
+        "asset": "/assets/img/logos-strip.webp",
+        "status": 200,
+        "bytes": 43890,
+        "type": "image/webp",
+        "cache": "public, max-age=31536000, immutable"
+      },
+      {
+        "asset": "/assets/img/logos-strip-2000.webp",
+        "status": 200,
+        "bytes": 8258,
+        "type": "image/webp",
+        "cache": "public, max-age=31536000, immutable"
+      },
+      {
+        "asset": "/assets/img/og.jpg",
+        "status": 200,
+        "bytes": 113258,
+        "type": "image/jpeg",
+        "cache": "public, max-age=31536000, immutable"
+      },
+      {
+        "asset": "/assets/fonts/Manrope-var.woff",
+        "status": 200,
+        "bytes": 36140,
+        "type": "font/woff",
+        "cache": "public, max-age=31536000, immutable"
+      },
+      {
+        "asset": "/favicon.ico",
+        "status": 200,
+        "bytes": 6006,
+        "type": "image/vnd.microsoft.icon",
+        "cache": "public, max-age=86400"
+      },
+      {
+        "asset": "/assets/img/logos.svg",
+        "status": 404,
+        "bytes": 38526,
+        "type": "text/html; charset=utf-8",
+        "cache": "public, max-age=31536000, immutable"
+      }
+    ],
+    "privacy": {
+      "enMentionsGithub": true,
+      "enMentionsVercel": false,
+      "plMentionsGithub": true,
+      "plMentionsVercel": false
+    }
+  },
+  "canonical": [
+    {
+      "url": "https://karolinakielar.com/",
+      "status": 200,
+      "title": "Karolina Kielar — UI/UX &amp; Graphic Designer",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com",
+      "hreflang": [
+        "en=https://karolinakielar.com",
+        "pl=https://karolinakielar.com/pl",
+        "x-default=https://karolinakielar.com"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/about",
+      "status": 200,
+      "title": "About — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/about",
+      "hreflang": [
+        "en=https://karolinakielar.com/about",
+        "pl=https://karolinakielar.com/pl/about",
+        "x-default=https://karolinakielar.com/about"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "FAQPage"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/work",
+      "status": 200,
+      "title": "Work — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/work",
+      "hreflang": [
+        "en=https://karolinakielar.com/work",
+        "pl=https://karolinakielar.com/pl/work",
+        "x-default=https://karolinakielar.com/work"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/karo-lab",
+      "status": 200,
+      "title": "KARO LAB — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/karo-lab",
+      "hreflang": [
+        "en=https://karolinakielar.com/karo-lab",
+        "pl=https://karolinakielar.com/pl/karo-lab",
+        "x-default=https://karolinakielar.com/karo-lab"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/privacy",
+      "status": 200,
+      "title": "Privacy &amp; Cookies — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/privacy",
+      "hreflang": [
+        "en=https://karolinakielar.com/privacy",
+        "pl=https://karolinakielar.com/pl/privacy",
+        "x-default=https://karolinakielar.com/privacy"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl",
+      "status": 200,
+      "title": "Karolina Kielar — projektantka UI/UX i grafiki",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl",
+      "hreflang": [
+        "en=https://karolinakielar.com",
+        "pl=https://karolinakielar.com/pl",
+        "x-default=https://karolinakielar.com"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/about",
+      "status": 200,
+      "title": "O mnie — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/about",
+      "hreflang": [
+        "en=https://karolinakielar.com/about",
+        "pl=https://karolinakielar.com/pl/about",
+        "x-default=https://karolinakielar.com/about"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "FAQPage"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work",
+      "status": 200,
+      "title": "Projekty — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/work",
+      "hreflang": [
+        "en=https://karolinakielar.com/work",
+        "pl=https://karolinakielar.com/pl/work",
+        "x-default=https://karolinakielar.com/work"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/karo-lab",
+      "status": 200,
+      "title": "KARO LAB — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/karo-lab",
+      "hreflang": [
+        "en=https://karolinakielar.com/karo-lab",
+        "pl=https://karolinakielar.com/pl/karo-lab",
+        "x-default=https://karolinakielar.com/karo-lab"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/privacy",
+      "status": 200,
+      "title": "Prywatność i cookies — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/privacy",
+      "hreflang": [
+        "en=https://karolinakielar.com/privacy",
+        "pl=https://karolinakielar.com/pl/privacy",
+        "x-default=https://karolinakielar.com/privacy"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/work/chemence",
+      "status": 200,
+      "title": "Chemence Medical — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/work/chemence",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/chemence",
+        "pl=https://karolinakielar.com/pl/work/chemence",
+        "x-default=https://karolinakielar.com/work/chemence"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/chemence",
+      "status": 200,
+      "title": "Chemence Medical — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/work/chemence",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/chemence",
+        "pl=https://karolinakielar.com/pl/work/chemence",
+        "x-default=https://karolinakielar.com/work/chemence"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/work/deer-design",
+      "status": 200,
+      "title": "Deer Design — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/work/deer-design",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/deer-design",
+        "pl=https://karolinakielar.com/pl/work/deer-design",
+        "x-default=https://karolinakielar.com/work/deer-design"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/deer-design",
+      "status": 200,
+      "title": "Deer Design — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/work/deer-design",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/deer-design",
+        "pl=https://karolinakielar.com/pl/work/deer-design",
+        "x-default=https://karolinakielar.com/work/deer-design"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/work/ft-alternatives",
+      "status": 200,
+      "title": "Alternatives by Franklin Templeton — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/work/ft-alternatives",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/ft-alternatives",
+        "pl=https://karolinakielar.com/pl/work/ft-alternatives",
+        "x-default=https://karolinakielar.com/work/ft-alternatives"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/ft-alternatives",
+      "status": 200,
+      "title": "Alternatives by Franklin Templeton — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/work/ft-alternatives",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/ft-alternatives",
+        "pl=https://karolinakielar.com/pl/work/ft-alternatives",
+        "x-default=https://karolinakielar.com/work/ft-alternatives"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/work/ktis",
+      "status": 200,
+      "title": "KTIS — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/work/ktis",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/ktis",
+        "pl=https://karolinakielar.com/pl/work/ktis",
+        "x-default=https://karolinakielar.com/work/ktis"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/ktis",
+      "status": 200,
+      "title": "KTIS — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/work/ktis",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/ktis",
+        "pl=https://karolinakielar.com/pl/work/ktis",
+        "x-default=https://karolinakielar.com/work/ktis"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/work/monsoon",
+      "status": 200,
+      "title": "MONSOON — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/work/monsoon",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/monsoon",
+        "pl=https://karolinakielar.com/pl/work/monsoon",
+        "x-default=https://karolinakielar.com/work/monsoon"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/monsoon",
+      "status": 200,
+      "title": "MONSOON — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/work/monsoon",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/monsoon",
+        "pl=https://karolinakielar.com/pl/work/monsoon",
+        "x-default=https://karolinakielar.com/work/monsoon"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/work/partners",
+      "status": 200,
+      "title": "&amp;Partners — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/work/partners",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/partners",
+        "pl=https://karolinakielar.com/pl/work/partners",
+        "x-default=https://karolinakielar.com/work/partners"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/partners",
+      "status": 200,
+      "title": "&amp;Partners — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/work/partners",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/partners",
+        "pl=https://karolinakielar.com/pl/work/partners",
+        "x-default=https://karolinakielar.com/work/partners"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/work/rapala",
+      "status": 200,
+      "title": "Rapala — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/work/rapala",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/rapala",
+        "pl=https://karolinakielar.com/pl/work/rapala",
+        "x-default=https://karolinakielar.com/work/rapala"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/rapala",
+      "status": 200,
+      "title": "Rapala — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/work/rapala",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/rapala",
+        "pl=https://karolinakielar.com/pl/work/rapala",
+        "x-default=https://karolinakielar.com/work/rapala"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/work/zielony-parapet",
+      "status": 200,
+      "title": "Zielony Parapet — Karolina Kielar",
+      "lang": "en",
+      "canonical": "https://karolinakielar.com/work/zielony-parapet",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/zielony-parapet",
+        "pl=https://karolinakielar.com/pl/work/zielony-parapet",
+        "x-default=https://karolinakielar.com/work/zielony-parapet"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/zielony-parapet",
+      "status": 200,
+      "title": "Zielony Parapet — Karolina Kielar",
+      "lang": "pl",
+      "canonical": "https://karolinakielar.com/pl/work/zielony-parapet",
+      "hreflang": [
+        "en=https://karolinakielar.com/work/zielony-parapet",
+        "pl=https://karolinakielar.com/pl/work/zielony-parapet",
+        "x-default=https://karolinakielar.com/work/zielony-parapet"
+      ],
+      "jsonLd": [
+        "Person",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "htmlLinks": [],
+      "server": "Vercel"
+    }
+  ],
+  "redirects": [
+    {
+      "url": "https://www.karolinakielar.com/",
+      "status": 301,
+      "location": "https://karolinakielar.com/",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/"
+    },
+    {
+      "url": "http://karolinakielar.com/",
+      "status": 308,
+      "location": "https://karolinakielar.com/",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/"
+    },
+    {
+      "url": "https://kk-strona.vercel.app/",
+      "status": 308,
+      "location": "https://karolinakielar.com/",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/"
+    },
+    {
+      "url": "https://karolinakielar.com/en",
+      "status": 308,
+      "location": "/",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/"
+    },
+    {
+      "url": "https://karolinakielar.com/en/about",
+      "status": 308,
+      "location": "/about",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/about"
+    },
+    {
+      "url": "https://karolinakielar.com/en/work/rapala",
+      "status": 308,
+      "location": "/work/rapala",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/work/rapala"
+    },
+    {
+      "url": "https://karolinakielar.com/index.html",
+      "status": 308,
+      "location": "/",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/"
+    },
+    {
+      "url": "https://karolinakielar.com/about.html",
+      "status": 308,
+      "location": "/about",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/about"
+    },
+    {
+      "url": "https://karolinakielar.com/work.html",
+      "status": 308,
+      "location": "/work",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/work"
+    },
+    {
+      "url": "https://karolinakielar.com/karo-lab.html",
+      "status": 308,
+      "location": "/karo-lab",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/karo-lab"
+    },
+    {
+      "url": "https://karolinakielar.com/privacy.html",
+      "status": 308,
+      "location": "/privacy",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/privacy"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/index.html",
+      "status": 308,
+      "location": "/pl",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/about.html",
+      "status": 308,
+      "location": "/pl/about",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/about"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work.html",
+      "status": 308,
+      "location": "/pl/work",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/work"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/karo-lab.html",
+      "status": 308,
+      "location": "/pl/karo-lab",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/karo-lab"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/privacy.html",
+      "status": 308,
+      "location": "/pl/privacy",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/privacy"
+    },
+    {
+      "url": "https://karolinakielar.com/work/chemence.html",
+      "status": 308,
+      "location": "/work/chemence",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/work/chemence"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/chemence.html",
+      "status": 308,
+      "location": "/pl/work/chemence",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/work/chemence"
+    },
+    {
+      "url": "https://karolinakielar.com/work/deer-design.html",
+      "status": 308,
+      "location": "/work/deer-design",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/work/deer-design"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/deer-design.html",
+      "status": 308,
+      "location": "/pl/work/deer-design",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/work/deer-design"
+    },
+    {
+      "url": "https://karolinakielar.com/work/ft-alternatives.html",
+      "status": 308,
+      "location": "/work/ft-alternatives",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/work/ft-alternatives"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/ft-alternatives.html",
+      "status": 308,
+      "location": "/pl/work/ft-alternatives",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/work/ft-alternatives"
+    },
+    {
+      "url": "https://karolinakielar.com/work/ktis.html",
+      "status": 308,
+      "location": "/work/ktis",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/work/ktis"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/ktis.html",
+      "status": 308,
+      "location": "/pl/work/ktis",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/work/ktis"
+    },
+    {
+      "url": "https://karolinakielar.com/work/monsoon.html",
+      "status": 308,
+      "location": "/work/monsoon",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/work/monsoon"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/monsoon.html",
+      "status": 308,
+      "location": "/pl/work/monsoon",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/work/monsoon"
+    },
+    {
+      "url": "https://karolinakielar.com/work/partners.html",
+      "status": 308,
+      "location": "/work/partners",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/work/partners"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/partners.html",
+      "status": 308,
+      "location": "/pl/work/partners",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/work/partners"
+    },
+    {
+      "url": "https://karolinakielar.com/work/rapala.html",
+      "status": 308,
+      "location": "/work/rapala",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/work/rapala"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/rapala.html",
+      "status": 308,
+      "location": "/pl/work/rapala",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/work/rapala"
+    },
+    {
+      "url": "https://karolinakielar.com/work/zielony-parapet.html",
+      "status": 308,
+      "location": "/work/zielony-parapet",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/work/zielony-parapet"
+    },
+    {
+      "url": "https://karolinakielar.com/pl/work/zielony-parapet.html",
+      "status": 308,
+      "location": "/pl/work/zielony-parapet",
+      "finalStatus": 200,
+      "finalUrl": "https://karolinakielar.com/pl/work/zielony-parapet"
+    }
+  ],
+  "intro": {
+    "introPresent": false,
+    "activeTag": "BODY",
+    "activeText": "Skip to content\nKarolina Kielar\nAvailabl",
+    "activeId": "",
+    "skipText": "Skip",
+    "skipTabIndex": 0,
+    "skipIsButton": true,
+    "afterTab": {
+      "tag": "A",
+      "text": "Skip to content"
+    }
+  },
+  "axeReports": [
+    {
+      "id": "home-en",
+      "url": "https://karolinakielar.com/",
+      "violations": [],
+      "extras": {
+        "htmlLang": "en",
+        "headingCount": 22,
+        "headings": [
+          {
+            "t": "H1",
+            "text": "The designer for brands that don’t do boring."
+          },
+          {
+            "t": "H2",
+            "text": "Give your image a little motion."
+          },
+          {
+            "t": "H2",
+            "text": "Selected work"
+          },
+          {
+            "t": "H2",
+            "text": "Curious about my approach?"
+          },
+          {
+            "t": "H2",
+            "text": "My services"
+          },
+          {
+            "t": "H3",
+            "text": "UI/UX Design"
+          },
+          {
+            "t": "H3",
+            "text": "Graphic Design"
+          },
+          {
+            "t": "H3",
+            "text": "Content Creation"
+          },
+          {
+            "t": "H2",
+            "text": "A clear process, from call to handoff"
+          },
+          {
+            "t": "H3",
+            "text": "Discovery & Research"
+          },
+          {
+            "t": "H3",
+            "text": "Strategy & Structure"
+          },
+          {
+            "t": "H3",
+            "text": "UX & Wireframes"
+          }
+        ],
+        "issues": [],
+        "title": "Karolina Kielar — UI/UX & Graphic Designer",
+        "cta": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(194, 69, 0)",
+          "text": "Try KARO LAB.",
+          "contrast": 5.07
+        }
+      }
+    },
+    {
+      "id": "home-pl",
+      "url": "https://karolinakielar.com/pl",
+      "violations": [],
+      "extras": {
+        "htmlLang": "pl",
+        "headingCount": 22,
+        "headings": [
+          {
+            "t": "H1",
+            "text": "Tworzę dla marek, które nie boją się wyróżniać."
+          },
+          {
+            "t": "H2",
+            "text": "Nadaj swojemu zdjęciu odrobinę ruchu."
+          },
+          {
+            "t": "H2",
+            "text": "Wybrane projekty"
+          },
+          {
+            "t": "H2",
+            "text": "Ciekawi Cię, jak pracuję?"
+          },
+          {
+            "t": "H2",
+            "text": "Moje usługi"
+          },
+          {
+            "t": "H3",
+            "text": "UI/UX Design"
+          },
+          {
+            "t": "H3",
+            "text": "Projektowanie graficzne"
+          },
+          {
+            "t": "H3",
+            "text": "Tworzenie treści"
+          },
+          {
+            "t": "H2",
+            "text": "6 kroków do udanego projektu"
+          },
+          {
+            "t": "H3",
+            "text": "Poznanie projektu"
+          },
+          {
+            "t": "H3",
+            "text": "Strategia i struktura"
+          },
+          {
+            "t": "H3",
+            "text": "UX i makiety"
+          }
+        ],
+        "issues": [],
+        "title": "Karolina Kielar — projektantka UI/UX i grafiki",
+        "cta": {
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(194, 69, 0)",
+          "text": "Wypróbuj KARO LAB.",
+          "contrast": 5.07
+        }
+      }
+    },
+    {
+      "id": "about-en",
+      "url": "https://karolinakielar.com/about",
+      "violations": [],
+      "extras": {
+        "htmlLang": "en",
+        "headingCount": 15,
+        "headings": [
+          {
+            "t": "H1",
+            "text": "About Karolina Kielar"
+          },
+          {
+            "t": "H2",
+            "text": "UI/UX Design"
+          },
+          {
+            "t": "H2",
+            "text": "Graphic Design"
+          },
+          {
+            "t": "H2",
+            "text": "Content Creation"
+          },
+          {
+            "t": "H2",
+            "text": "Every project"
+          },
+          {
+            "t": "H2",
+            "text": "Still have a question?"
+          },
+          {
+            "t": "H3",
+            "text": "What do you design?"
+          },
+          {
+            "t": "H3",
+            "text": "Can you build the website too?"
+          },
+          {
+            "t": "H3",
+            "text": "Which industries have you worked in?"
+          },
+          {
+            "t": "H3",
+            "text": "Where are you based?"
+          },
+          {
+            "t": "H3",
+            "text": "How do we start?"
+          },
+          {
+            "t": "H3",
+            "text": "Experience in design"
+          }
+        ],
+        "issues": [],
+        "title": "About — Karolina Kielar",
+        "cta": null
+      }
+    },
+    {
+      "id": "work-en",
+      "url": "https://karolinakielar.com/work",
+      "violations": [],
+      "extras": {
+        "htmlLang": "en",
+        "headingCount": 10,
+        "headings": [
+          {
+            "t": "H1",
+            "text": "Work"
+          },
+          {
+            "t": "H2",
+            "text": "FT Alternatives"
+          },
+          {
+            "t": "H2",
+            "text": "Monsoon"
+          },
+          {
+            "t": "H2",
+            "text": "Rapala"
+          },
+          {
+            "t": "H2",
+            "text": "Deer Design"
+          },
+          {
+            "t": "H2",
+            "text": "&Partners"
+          },
+          {
+            "t": "H2",
+            "text": "Chemence Medical"
+          },
+          {
+            "t": "H2",
+            "text": "KTIS"
+          },
+          {
+            "t": "H2",
+            "text": "Zielony Parapet"
+          },
+          {
+            "t": "H2",
+            "text": "Have a project in mind? Let’s make it happen."
+          }
+        ],
+        "issues": [],
+        "title": "Work — Karolina Kielar",
+        "cta": null
+      }
+    },
+    {
+      "id": "case-rapala",
+      "url": "https://karolinakielar.com/work/rapala",
+      "violations": [],
+      "extras": {
+        "htmlLang": "en",
+        "headingCount": 9,
+        "headings": [
+          {
+            "t": "H1",
+            "text": "Rapala Travel Concierge"
+          },
+          {
+            "t": "H2",
+            "text": "ABOUT THE PROJECT"
+          },
+          {
+            "t": "H2",
+            "text": "MY APPROACH"
+          },
+          {
+            "t": "H2",
+            "text": "OUTCOME"
+          },
+          {
+            "t": "H3",
+            "text": "Discovery workshops"
+          },
+          {
+            "t": "H3",
+            "text": "Visual direction"
+          },
+          {
+            "t": "H3",
+            "text": "Site architecture"
+          },
+          {
+            "t": "H3",
+            "text": "UX/UI & WordPress"
+          },
+          {
+            "t": "H2",
+            "text": "Have a project in mind? Let’s make it happen."
+          }
+        ],
+        "issues": [],
+        "title": "Rapala — Karolina Kielar",
+        "cta": null
+      }
+    },
+    {
+      "id": "karo-lab",
+      "url": "https://karolinakielar.com/karo-lab",
+      "violations": [],
+      "extras": {
+        "htmlLang": "en",
+        "headingCount": 12,
+        "headings": [
+          {
+            "t": "H1",
+            "text": "KARO LAB"
+          },
+          {
+            "t": "H2",
+            "text": "Try KARO LAB."
+          },
+          {
+            "t": "H2",
+            "text": "From idea to working product."
+          },
+          {
+            "t": "H2",
+            "text": "AI helps me work smarter."
+          },
+          {
+            "t": "H3",
+            "text": "Research"
+          },
+          {
+            "t": "H3",
+            "text": "Moodboards & concepts"
+          },
+          {
+            "t": "H3",
+            "text": "UX/UI exploration"
+          },
+          {
+            "t": "H3",
+            "text": "Visual creation"
+          },
+          {
+            "t": "H3",
+            "text": "Prototyping"
+          },
+          {
+            "t": "H3",
+            "text": "Vibe coding"
+          },
+          {
+            "t": "H2",
+            "text": "Good ideas deserve to go further."
+          },
+          {
+            "t": "H2",
+            "text": "Make your image move."
+          }
+        ],
+        "issues": [],
+        "title": "KARO LAB — Karolina Kielar",
+        "cta": null
+      }
+    },
+    {
+      "id": "privacy-en",
+      "url": "https://karolinakielar.com/privacy",
+      "violations": [],
+      "extras": {
+        "htmlLang": "en",
+        "headingCount": 10,
+        "headings": [
+          {
+            "t": "H1",
+            "text": "Privacy Policy"
+          },
+          {
+            "t": "H2",
+            "text": "Who is responsible"
+          },
+          {
+            "t": "H2",
+            "text": "What data I process"
+          },
+          {
+            "t": "H2",
+            "text": "Why and on what basis"
+          },
+          {
+            "t": "H2",
+            "text": "How long and who receives it"
+          },
+          {
+            "t": "H2",
+            "text": "Cookies"
+          },
+          {
+            "t": "H3",
+            "text": "Necessary"
+          },
+          {
+            "t": "H3",
+            "text": "Analytics"
+          },
+          {
+            "t": "H3",
+            "text": "Marketing"
+          },
+          {
+            "t": "H2",
+            "text": "Your rights"
+          }
+        ],
+        "issues": [],
+        "title": "Privacy & Cookies — Karolina Kielar",
+        "cta": null
+      }
+    },
+    {
+      "id": "privacy-pl",
+      "url": "https://karolinakielar.com/pl/privacy",
+      "violations": [],
+      "extras": {
+        "htmlLang": "pl",
+        "headingCount": 10,
+        "headings": [
+          {
+            "t": "H1",
+            "text": "Polityka prywatności"
+          },
+          {
+            "t": "H2",
+            "text": "Kto odpowiada"
+          },
+          {
+            "t": "H2",
+            "text": "Jakie dane przetwarzam"
+          },
+          {
+            "t": "H2",
+            "text": "Po co i na jakiej podstawie"
+          },
+          {
+            "t": "H2",
+            "text": "Jak długo i kto je otrzymuje"
+          },
+          {
+            "t": "H2",
+            "text": "Cookies"
+          },
+          {
+            "t": "H3",
+            "text": "Niezbędne"
+          },
+          {
+            "t": "H3",
+            "text": "Analityczne"
+          },
+          {
+            "t": "H3",
+            "text": "Marketing"
+          },
+          {
+            "t": "H2",
+            "text": "Twoje prawa"
+          }
+        ],
+        "issues": [],
+        "title": "Prywatność i cookies — Karolina Kielar",
+        "cta": null
+      }
+    }
+  ],
+  "lighthouse": {
+    "runs": [
+      {
+        "id": "home-en",
+        "url": "https://karolinakielar.com/",
+        "formFactor": "mobile",
+        "run": 1,
+        "lighthouseVersion": "13.7.0",
+        "fetchTime": "2026-12-18T17:40:11.627Z",
+        "throttlingMethod": "devtools",
+        "scores": {
+          "performance": 89,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcp": {
+            "id": "first-contentful-paint",
+            "score": 0.84,
+            "displayValue": "2.0 s",
+            "numericValue": 2010.717
+          },
+          "lcp": {
+            "id": "largest-contentful-paint",
+            "score": 0.97,
+            "displayValue": "2.0 s",
+            "numericValue": 2010.717
+          },
+          "tbt": {
+            "id": "total-blocking-time",
+            "score": 1,
+            "displayValue": "50 ms",
+            "numericValue": 53.01299999999992
+          },
+          "cls": {
+            "id": "cumulative-layout-shift",
+            "score": 1,
+            "displayValue": "0",
+            "numericValue": 0
+          },
+          "si": {
+            "id": "speed-index",
+            "score": 0.09,
+            "displayValue": "10.0 s",
+            "numericValue": 10023
+          },
+          "tti": {
+            "id": "interactive",
+            "score": 0.88,
+            "displayValue": "4.0 s",
+            "numericValue": 3961.408000015259
+          },
+          "bytes": {
+            "id": "total-byte-weight",
+            "score": 1,
+            "displayValue": "Total size was 388 KiB",
+            "numericValue": 397216
+          }
+        },
+        "a11yFails": [],
+        "seoFails": [],
+        "perfFails": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "score": 0.84,
+            "displayValue": "2.0 s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "score": 0.97,
+            "displayValue": "2.0 s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "score": 0.09,
+            "displayValue": "10.0 s"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.96,
+            "displayValue": "100 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.88,
+            "displayValue": "4.0 s"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "LCP request discovery",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 190 ms"
+          }
+        ],
+        "bpFails": []
+      },
+      {
+        "id": "home-en",
+        "url": "https://karolinakielar.com/",
+        "formFactor": "mobile",
+        "run": 2,
+        "lighthouseVersion": "13.7.0",
+        "fetchTime": "2026-12-18T17:40:33.759Z",
+        "throttlingMethod": "devtools",
+        "scores": {
+          "performance": 89,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcp": {
+            "id": "first-contentful-paint",
+            "score": 0.84,
+            "displayValue": "2.0 s",
+            "numericValue": 1992.417
+          },
+          "lcp": {
+            "id": "largest-contentful-paint",
+            "score": 0.97,
+            "displayValue": "2.0 s",
+            "numericValue": 1992.417
+          },
+          "tbt": {
+            "id": "total-blocking-time",
+            "score": 1,
+            "displayValue": "50 ms",
+            "numericValue": 51.66399999999976
+          },
+          "cls": {
+            "id": "cumulative-layout-shift",
+            "score": 1,
+            "displayValue": "0",
+            "numericValue": 0
+          },
+          "si": {
+            "id": "speed-index",
+            "score": 0.09,
+            "displayValue": "10.0 s",
+            "numericValue": 9983
+          },
+          "tti": {
+            "id": "interactive",
+            "score": 0.88,
+            "displayValue": "4.0 s",
+            "numericValue": 3963.218
+          },
+          "bytes": {
+            "id": "total-byte-weight",
+            "score": 1,
+            "displayValue": "Total size was 388 KiB",
+            "numericValue": 397146
+          }
+        },
+        "a11yFails": [],
+        "seoFails": [],
+        "perfFails": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "score": 0.84,
+            "displayValue": "2.0 s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "score": 0.97,
+            "displayValue": "2.0 s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "score": 0.09,
+            "displayValue": "10.0 s"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.96,
+            "displayValue": "100 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.88,
+            "displayValue": "4.0 s"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "score": 0.5,
+            "displayValue": "Est savings of 21 KiB"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "LCP request discovery",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 190 ms"
+          }
+        ],
+        "bpFails": []
+      },
+      {
+        "id": "home-en",
+        "url": "https://karolinakielar.com/",
+        "formFactor": "mobile",
+        "run": 3,
+        "lighthouseVersion": "13.7.0",
+        "fetchTime": "2026-12-18T17:40:55.775Z",
+        "throttlingMethod": "devtools",
+        "scores": {
+          "performance": 89,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcp": {
+            "id": "first-contentful-paint",
+            "score": 0.85,
+            "displayValue": "2.0 s",
+            "numericValue": 1979.638
+          },
+          "lcp": {
+            "id": "largest-contentful-paint",
+            "score": 0.97,
+            "displayValue": "2.0 s",
+            "numericValue": 1979.638
+          },
+          "tbt": {
+            "id": "total-blocking-time",
+            "score": 1,
+            "displayValue": "60 ms",
+            "numericValue": 59.210000000000036
+          },
+          "cls": {
+            "id": "cumulative-layout-shift",
+            "score": 1,
+            "displayValue": "0",
+            "numericValue": 0
+          },
+          "si": {
+            "id": "speed-index",
+            "score": 0.09,
+            "displayValue": "10.0 s",
+            "numericValue": 9981
+          },
+          "tti": {
+            "id": "interactive",
+            "score": 0.88,
+            "displayValue": "3.9 s",
+            "numericValue": 3925.805000015259
+          },
+          "bytes": {
+            "id": "total-byte-weight",
+            "score": 1,
+            "displayValue": "Total size was 388 KiB",
+            "numericValue": 397206
+          }
+        },
+        "a11yFails": [],
+        "seoFails": [],
+        "perfFails": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "score": 0.85,
+            "displayValue": "2.0 s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "score": 0.97,
+            "displayValue": "2.0 s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "score": 0.09,
+            "displayValue": "10.0 s"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.95,
+            "displayValue": "110 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.88,
+            "displayValue": "3.9 s"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "score": 0.5,
+            "displayValue": "Est savings of 21 KiB"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "LCP request discovery",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 190 ms"
+          }
+        ],
+        "bpFails": []
+      },
+      {
+        "id": "home-en",
+        "url": "https://karolinakielar.com/",
+        "formFactor": "desktop",
+        "run": 1,
+        "lighthouseVersion": "13.7.0",
+        "fetchTime": "2026-12-18T17:41:17.687Z",
+        "throttlingMethod": "simulate",
+        "scores": {
+          "performance": 93,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcp": {
+            "id": "first-contentful-paint",
+            "score": 0.69,
+            "displayValue": "1.3 s",
+            "numericValue": 1284.3638499999997
+          },
+          "lcp": {
+            "id": "largest-contentful-paint",
+            "score": 0.87,
+            "displayValue": "1.3 s",
+            "numericValue": 1284.3638499999997
+          },
+          "tbt": {
+            "id": "total-blocking-time",
+            "score": 1,
+            "displayValue": "20 ms",
+            "numericValue": 21
+          },
+          "cls": {
+            "id": "cumulative-layout-shift",
+            "score": 1,
+            "displayValue": "0",
+            "numericValue": 0.00004385253158073669
+          },
+          "si": {
+            "id": "speed-index",
+            "score": 0.89,
+            "displayValue": "1.3 s",
+            "numericValue": 1340.1744665469814
+          },
+          "tti": {
+            "id": "interactive",
+            "score": 0.79,
+            "displayValue": "3.0 s",
+            "numericValue": 3042.1258934999996
+          },
+          "bytes": {
+            "id": "total-byte-weight",
+            "score": 1,
+            "displayValue": "Total size was 459 KiB",
+            "numericValue": 470469
+          }
+        },
+        "a11yFails": [],
+        "seoFails": [],
+        "perfFails": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "score": 0.69,
+            "displayValue": "1.3 s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "score": 0.87,
+            "displayValue": "1.3 s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "score": 0.89,
+            "displayValue": "1.3 s"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.97,
+            "displayValue": "90 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.79,
+            "displayValue": "3.0 s"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "score": 0.5,
+            "displayValue": "Est savings of 11 KiB"
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 57 KiB"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "score": 0.5,
+            "displayValue": "Est savings of 20 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 130 ms"
+          }
+        ],
+        "bpFails": []
+      },
+      {
+        "id": "home-en",
+        "url": "https://karolinakielar.com/",
+        "formFactor": "desktop",
+        "run": 2,
+        "lighthouseVersion": "13.7.0",
+        "fetchTime": "2026-12-18T17:41:25.879Z",
+        "throttlingMethod": "simulate",
+        "scores": {
+          "performance": 93,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcp": {
+            "id": "first-contentful-paint",
+            "score": 0.71,
+            "displayValue": "1.3 s",
+            "numericValue": 1262.4472
+          },
+          "lcp": {
+            "id": "largest-contentful-paint",
+            "score": 0.88,
+            "displayValue": "1.3 s",
+            "numericValue": 1262.4472
+          },
+          "tbt": {
+            "id": "total-blocking-time",
+            "score": 1,
+            "displayValue": "20 ms",
+            "numericValue": 21.5
+          },
+          "cls": {
+            "id": "cumulative-layout-shift",
+            "score": 1,
+            "displayValue": "0",
+            "numericValue": 0.00004385592231586825
+          },
+          "si": {
+            "id": "speed-index",
+            "score": 0.88,
+            "displayValue": "1.3 s",
+            "numericValue": 1344.6500020209771
+          },
+          "tti": {
+            "id": "interactive",
+            "score": 0.8,
+            "displayValue": "3.0 s",
+            "numericValue": 2985.7803520000007
+          },
+          "bytes": {
+            "id": "total-byte-weight",
+            "score": 1,
+            "displayValue": "Total size was 459 KiB",
+            "numericValue": 470440
+          }
+        },
+        "a11yFails": [],
+        "seoFails": [],
+        "perfFails": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "score": 0.71,
+            "displayValue": "1.3 s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "score": 0.88,
+            "displayValue": "1.3 s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "score": 0.88,
+            "displayValue": "1.3 s"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.97,
+            "displayValue": "90 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.8,
+            "displayValue": "3.0 s"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "score": 0.5,
+            "displayValue": "Est savings of 11 KiB"
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 57 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 130 ms"
+          }
+        ],
+        "bpFails": []
+      },
+      {
+        "id": "home-en",
+        "url": "https://karolinakielar.com/",
+        "formFactor": "desktop",
+        "run": 3,
+        "lighthouseVersion": "13.7.0",
+        "fetchTime": "2026-12-18T17:41:34.010Z",
+        "throttlingMethod": "simulate",
+        "scores": {
+          "performance": 93,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcp": {
+            "id": "first-contentful-paint",
+            "score": 0.71,
+            "displayValue": "1.3 s",
+            "numericValue": 1267.1796000000002
+          },
+          "lcp": {
+            "id": "largest-contentful-paint",
+            "score": 0.88,
+            "displayValue": "1.3 s",
+            "numericValue": 1267.1796000000002
+          },
+          "tbt": {
+            "id": "total-blocking-time",
+            "score": 1,
+            "displayValue": "20 ms",
+            "numericValue": 24
+          },
+          "cls": {
+            "id": "cumulative-layout-shift",
+            "score": 1,
+            "displayValue": "0",
+            "numericValue": 0.00004265899281442901
+          },
+          "si": {
+            "id": "speed-index",
+            "score": 0.85,
+            "displayValue": "1.4 s",
+            "numericValue": 1434.9602192633133
+          },
+          "tti": {
+            "id": "interactive",
+            "score": 0.8,
+            "displayValue": "3.0 s",
+            "numericValue": 3008.3401460000005
+          },
+          "bytes": {
+            "id": "total-byte-weight",
+            "score": 1,
+            "displayValue": "Total size was 459 KiB",
+            "numericValue": 470294
+          }
+        },
+        "a11yFails": [],
+        "seoFails": [],
+        "perfFails": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "score": 0.71,
+            "displayValue": "1.3 s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "score": 0.88,
+            "displayValue": "1.3 s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "score": 0.85,
+            "displayValue": "1.4 s"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.97,
+            "displayValue": "100 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.8,
+            "displayValue": "3.0 s"
+          },
+          {
+            "id": "unused-css-rules",
+            "title": "Reduce unused CSS",
+            "score": 0.5,
+            "displayValue": "Est savings of 11 KiB"
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 57 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 120 ms"
+          }
+        ],
+        "bpFails": []
+      },
+      {
+        "id": "home-pl",
+        "url": "https://karolinakielar.com/pl",
+        "formFactor": "mobile",
+        "run": 1,
+        "lighthouseVersion": "13.7.0",
+        "fetchTime": "2026-12-18T17:41:42.249Z",
+        "throttlingMethod": "devtools",
+        "scores": {
+          "performance": 89,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcp": {
+            "id": "first-contentful-paint",
+            "score": 0.85,
+            "displayValue": "2.0 s",
+            "numericValue": 1959.801
+          },
+          "lcp": {
+            "id": "largest-contentful-paint",
+            "score": 0.97,
+            "displayValue": "2.0 s",
+            "numericValue": 1959.801
+          },
+          "tbt": {
+            "id": "total-blocking-time",
+            "score": 1,
+            "displayValue": "60 ms",
+            "numericValue": 56.64499999999998
+          },
+          "cls": {
+            "id": "cumulative-layout-shift",
+            "score": 1,
+            "displayValue": "0",
+            "numericValue": 0
+          },
+          "si": {
+            "id": "speed-index",
+            "score": 0.09,
+            "displayValue": "10.0 s",
+            "numericValue": 10003
+          },
+          "tti": {
+            "id": "interactive",
+            "score": 0.89,
+            "displayValue": "3.8 s",
+            "numericValue": 3838.973
+          },
+          "bytes": {
+            "id": "total-byte-weight",
+            "score": 1,
+            "displayValue": "Total size was 375 KiB",
+            "numericValue": 383794
+          }
+        },
+        "a11yFails": [],
+        "seoFails": [],
+        "perfFails": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "score": 0.85,
+            "displayValue": "2.0 s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "score": 0.97,
+            "displayValue": "2.0 s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "score": 0.09,
+            "displayValue": "10.0 s"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.95,
+            "displayValue": "110 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.89,
+            "displayValue": "3.8 s"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "score": 0.5,
+            "displayValue": "Est savings of 21 KiB"
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "LCP request discovery",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 200 ms"
+          }
+        ],
+        "bpFails": []
+      },
+      {
+        "id": "about-en",
+        "url": "https://karolinakielar.com/about",
+        "formFactor": "mobile",
+        "run": 1,
+        "lighthouseVersion": "13.7.0",
+        "fetchTime": "2026-12-18T17:42:03.932Z",
+        "throttlingMethod": "devtools",
+        "scores": {
+          "performance": 83,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcp": {
+            "id": "first-contentful-paint",
+            "score": 0.88,
+            "displayValue": "1.8 s",
+            "numericValue": 1848.223
+          },
+          "lcp": {
+            "id": "largest-contentful-paint",
+            "score": 0.38,
+            "displayValue": "4.5 s",
+            "numericValue": 4459.845
+          },
+          "tbt": {
+            "id": "total-blocking-time",
+            "score": 1,
+            "displayValue": "50 ms",
+            "numericValue": 48.36799999999994
+          },
+          "cls": {
+            "id": "cumulative-layout-shift",
+            "score": 1,
+            "displayValue": "0",
+            "numericValue": 0
+          },
+          "si": {
+            "id": "speed-index",
+            "score": 0.96,
+            "displayValue": "2.8 s",
+            "numericValue": 2807
+          },
+          "tti": {
+            "id": "interactive",
+            "score": 0.92,
+            "displayValue": "3.5 s",
+            "numericValue": 3461.0180000152586
+          },
+          "bytes": {
+            "id": "total-byte-weight",
+            "score": 1,
+            "displayValue": "Total size was 301 KiB",
+            "numericValue": 308695
+          }
+        },
+        "a11yFails": [],
+        "seoFails": [],
+        "perfFails": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "score": 0.88,
+            "displayValue": "1.8 s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "score": 0.38,
+            "displayValue": "4.5 s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "score": 0.96,
+            "displayValue": "2.8 s"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.96,
+            "displayValue": "100 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.92,
+            "displayValue": "3.5 s"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "score": 0,
+            "displayValue": "Est savings of 29 KiB"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "LCP breakdown",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 190 ms"
+          }
+        ],
+        "bpFails": []
+      },
+      {
+        "id": "case-rapala",
+        "url": "https://karolinakielar.com/work/rapala",
+        "formFactor": "mobile",
+        "run": 1,
+        "lighthouseVersion": "13.7.0",
+        "fetchTime": "2026-12-18T17:42:24.483Z",
+        "throttlingMethod": "devtools",
+        "scores": {
+          "performance": 82,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcp": {
+            "id": "first-contentful-paint",
+            "score": 0.89,
+            "displayValue": "1.8 s",
+            "numericValue": 1838.541
+          },
+          "lcp": {
+            "id": "largest-contentful-paint",
+            "score": 0.35,
+            "displayValue": "4.6 s",
+            "numericValue": 4573.46
+          },
+          "tbt": {
+            "id": "total-blocking-time",
+            "score": 1,
+            "displayValue": "50 ms",
+            "numericValue": 46.00200000000041
+          },
+          "cls": {
+            "id": "cumulative-layout-shift",
+            "score": 1,
+            "displayValue": "0",
+            "numericValue": 0
+          },
+          "si": {
+            "id": "speed-index",
+            "score": 0.95,
+            "displayValue": "2.9 s",
+            "numericValue": 2935
+          },
+          "tti": {
+            "id": "interactive",
+            "score": 0.93,
+            "displayValue": "3.4 s",
+            "numericValue": 3383.097
+          },
+          "bytes": {
+            "id": "total-byte-weight",
+            "score": 1,
+            "displayValue": "Total size was 278 KiB",
+            "numericValue": 284436
+          }
+        },
+        "a11yFails": [],
+        "seoFails": [],
+        "perfFails": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "score": 0.89,
+            "displayValue": "1.8 s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "score": 0.35,
+            "displayValue": "4.6 s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "score": 0.95,
+            "displayValue": "2.9 s"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.97,
+            "displayValue": "100 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.93,
+            "displayValue": "3.4 s"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "LCP breakdown",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "LCP request discovery",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 190 ms"
+          }
+        ],
+        "bpFails": []
+      },
+      {
+        "id": "karo-lab",
+        "url": "https://karolinakielar.com/karo-lab",
+        "formFactor": "mobile",
+        "run": 1,
+        "lighthouseVersion": "13.7.0",
+        "fetchTime": "2026-12-18T17:42:44.881Z",
+        "throttlingMethod": "devtools",
+        "scores": {
+          "performance": 82,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcp": {
+            "id": "first-contentful-paint",
+            "score": 0.87,
+            "displayValue": "1.9 s",
+            "numericValue": 1914.529
+          },
+          "lcp": {
+            "id": "largest-contentful-paint",
+            "score": 0.34,
+            "displayValue": "4.6 s",
+            "numericValue": 4631.023
+          },
+          "tbt": {
+            "id": "total-blocking-time",
+            "score": 1,
+            "displayValue": "40 ms",
+            "numericValue": 43.62999998474106
+          },
+          "cls": {
+            "id": "cumulative-layout-shift",
+            "score": 1,
+            "displayValue": "0",
+            "numericValue": 0
+          },
+          "si": {
+            "id": "speed-index",
+            "score": 0.95,
+            "displayValue": "2.9 s",
+            "numericValue": 2882
+          },
+          "tti": {
+            "id": "interactive",
+            "score": 0.91,
+            "displayValue": "3.6 s",
+            "numericValue": 3626.497999984741
+          },
+          "bytes": {
+            "id": "total-byte-weight",
+            "score": 1,
+            "displayValue": "Total size was 361 KiB",
+            "numericValue": 369826
+          }
+        },
+        "a11yFails": [],
+        "seoFails": [],
+        "perfFails": [
+          {
+            "id": "first-contentful-paint",
+            "title": "First Contentful Paint",
+            "score": 0.87,
+            "displayValue": "1.9 s"
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "score": 0.34,
+            "displayValue": "4.6 s"
+          },
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "score": 0.95,
+            "displayValue": "2.9 s"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.97,
+            "displayValue": "90 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.91,
+            "displayValue": "3.6 s"
+          },
+          {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "score": 0,
+            "displayValue": "Est savings of 67 KiB"
+          },
+          {
+            "id": "lcp-breakdown-insight",
+            "title": "LCP breakdown",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "lcp-discovery-insight",
+            "title": "LCP request discovery",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0,
+            "displayValue": null
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 200 ms"
+          }
+        ],
+        "bpFails": []
+      }
+    ],
+    "homeMobileMedian": {
+      "id": "home-en",
+      "url": "https://karolinakielar.com/",
+      "formFactor": "mobile",
+      "run": 2,
+      "lighthouseVersion": "13.7.0",
+      "fetchTime": "2026-12-18T17:40:33.759Z",
+      "throttlingMethod": "devtools",
+      "scores": {
+        "performance": 89,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp": {
+          "id": "first-contentful-paint",
+          "score": 0.84,
+          "displayValue": "2.0 s",
+          "numericValue": 1992.417
+        },
+        "lcp": {
+          "id": "largest-contentful-paint",
+          "score": 0.97,
+          "displayValue": "2.0 s",
+          "numericValue": 1992.417
+        },
+        "tbt": {
+          "id": "total-blocking-time",
+          "score": 1,
+          "displayValue": "50 ms",
+          "numericValue": 51.66399999999976
+        },
+        "cls": {
+          "id": "cumulative-layout-shift",
+          "score": 1,
+          "displayValue": "0",
+          "numericValue": 0
+        },
+        "si": {
+          "id": "speed-index",
+          "score": 0.09,
+          "displayValue": "10.0 s",
+          "numericValue": 9983
+        },
+        "tti": {
+          "id": "interactive",
+          "score": 0.88,
+          "displayValue": "4.0 s",
+          "numericValue": 3963.218
+        },
+        "bytes": {
+          "id": "total-byte-weight",
+          "score": 1,
+          "displayValue": "Total size was 388 KiB",
+          "numericValue": 397146
+        }
+      },
+      "a11yFails": [],
+      "seoFails": [],
+      "perfFails": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.84,
+          "displayValue": "2.0 s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.97,
+          "displayValue": "2.0 s"
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "score": 0.09,
+          "displayValue": "10.0 s"
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.96,
+          "displayValue": "100 ms"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.88,
+          "displayValue": "4.0 s"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 21 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "legacy-javascript-insight",
+          "title": "Legacy JavaScript",
+          "score": 0.5,
+          "displayValue": "Est savings of 14 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 190 ms"
+        }
+      ],
+      "bpFails": []
+    },
+    "homeDesktopMedian": {
+      "id": "home-en",
+      "url": "https://karolinakielar.com/",
+      "formFactor": "desktop",
+      "run": 2,
+      "lighthouseVersion": "13.7.0",
+      "fetchTime": "2026-12-18T17:41:25.879Z",
+      "throttlingMethod": "simulate",
+      "scores": {
+        "performance": 93,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp": {
+          "id": "first-contentful-paint",
+          "score": 0.71,
+          "displayValue": "1.3 s",
+          "numericValue": 1262.4472
+        },
+        "lcp": {
+          "id": "largest-contentful-paint",
+          "score": 0.88,
+          "displayValue": "1.3 s",
+          "numericValue": 1262.4472
+        },
+        "tbt": {
+          "id": "total-blocking-time",
+          "score": 1,
+          "displayValue": "20 ms",
+          "numericValue": 21.5
+        },
+        "cls": {
+          "id": "cumulative-layout-shift",
+          "score": 1,
+          "displayValue": "0",
+          "numericValue": 0.00004385592231586825
+        },
+        "si": {
+          "id": "speed-index",
+          "score": 0.88,
+          "displayValue": "1.3 s",
+          "numericValue": 1344.6500020209771
+        },
+        "tti": {
+          "id": "interactive",
+          "score": 0.8,
+          "displayValue": "3.0 s",
+          "numericValue": 2985.7803520000007
+        },
+        "bytes": {
+          "id": "total-byte-weight",
+          "score": 1,
+          "displayValue": "Total size was 459 KiB",
+          "numericValue": 470440
+        }
+      },
+      "a11yFails": [],
+      "seoFails": [],
+      "perfFails": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.71,
+          "displayValue": "1.3 s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.88,
+          "displayValue": "1.3 s"
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "score": 0.88,
+          "displayValue": "1.3 s"
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.97,
+          "displayValue": "90 ms"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.8,
+          "displayValue": "3.0 s"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0.5,
+          "displayValue": "Est savings of 11 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "score": 0.5,
+          "displayValue": "Est savings of 57 KiB"
+        },
+        {
+          "id": "legacy-javascript-insight",
+          "title": "Legacy JavaScript",
+          "score": 0.5,
+          "displayValue": "Est savings of 14 KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "displayValue": null
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 130 ms"
+        }
+      ],
+      "bpFails": []
+    },
+    "homeMobilePerfMedian": 89,
+    "homeDesktopPerfMedian": 93
+  }
+}
