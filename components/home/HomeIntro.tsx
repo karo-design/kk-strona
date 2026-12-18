@@ -75,7 +75,6 @@ export function HomeIntro({ locale, onDone }: Props) {
     document.documentElement.classList.add("opn-on");
 
     const skipBtn = el.querySelector<HTMLButtonElement>(".opn__skip");
-    skipBtn?.focus({ preventScroll: true });
 
     const done = new Promise<void>((res) => {
       let ended = false;
