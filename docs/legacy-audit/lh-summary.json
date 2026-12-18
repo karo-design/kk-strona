@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "performance": 78,
+    "accessibility": 94,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "first-contentful-paint": "1.8\u00a0s",
+    "largest-contentful-paint": "4.0\u00a0s",
+    "total-blocking-time": "30\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "8.6\u00a0s",
+    "interactive": "2.4\u00a0s",
+    "total-byte-weight": "Total size was 774\u00a0KiB"
+  }
+}

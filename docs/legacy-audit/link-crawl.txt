@@ -1,0 +1,46 @@
+200	https://karolinakielar.com/	Karolina Kielar — UI/UX & Graphic Designer
+200	https://karolinakielar.com/about	About — Karolina Kielar
+200	https://karolinakielar.com/about.html	About — Karolina Kielar
+200	https://karolinakielar.com/apple-touch-icon.png	
+200	https://karolinakielar.com/assets/fonts/Manrope-var.woff	
+200	https://karolinakielar.com/css/style.css?v=95964345	
+200	https://karolinakielar.com/favicon.ico	
+200	https://karolinakielar.com/favicon.svg	
+200	https://karolinakielar.com/index.html	Karolina Kielar — UI/UX & Graphic Designer
+200	https://karolinakielar.com/karo-lab	KARO LAB — Karolina Kielar
+200	https://karolinakielar.com/karo-lab.html	KARO LAB — Karolina Kielar
+200	https://karolinakielar.com/pl	Karolina Kielar — Projektantka UI/UX i graficzna
+200	https://karolinakielar.com/pl/about	O mnie — Karolina Kielar
+200	https://karolinakielar.com/pl/index.html	Karolina Kielar — Projektantka UI/UX i graficzna
+200	https://karolinakielar.com/pl/karo-lab	KARO LAB — Karolina Kielar
+200	https://karolinakielar.com/pl/privacy	Polityka prywatności — Karolina Kielar
+200	https://karolinakielar.com/pl/work	Projekty — Karolina Kielar
+200	https://karolinakielar.com/pl/work/chemence	Chemence Medical — Karolina Kielar
+200	https://karolinakielar.com/pl/work/deer-design	Deer Design — Karolina Kielar
+200	https://karolinakielar.com/pl/work/ft-alternatives	FT Alternatives — Karolina Kielar
+200	https://karolinakielar.com/pl/work/ktis	KTIS — Karolina Kielar
+200	https://karolinakielar.com/pl/work/monsoon	Monsoon — Karolina Kielar
+200	https://karolinakielar.com/pl/work/partners	&Partners — Karolina Kielar
+200	https://karolinakielar.com/pl/work/rapala	Rapala — Karolina Kielar
+200	https://karolinakielar.com/pl/work/zielony-parapet	Zielony Parapet — Karolina Kielar
+200	https://karolinakielar.com/privacy	Privacy Policy — Karolina Kielar
+200	https://karolinakielar.com/privacy.html	Privacy Policy — Karolina Kielar
+200	https://karolinakielar.com/site.webmanifest	
+200	https://karolinakielar.com/work	Work — Karolina Kielar
+200	https://karolinakielar.com/work.html	Work — Karolina Kielar
+200	https://karolinakielar.com/work/chemence	Chemence Medical — Karolina Kielar
+200	https://karolinakielar.com/work/chemence.html	Chemence Medical — Karolina Kielar
+200	https://karolinakielar.com/work/deer-design	Deer Design — Karolina Kielar
+200	https://karolinakielar.com/work/deer-design.html	Deer Design — Karolina Kielar
+200	https://karolinakielar.com/work/ft-alternatives	FT Alternatives — Karolina Kielar
+200	https://karolinakielar.com/work/ft-alternatives.html	FT Alternatives — Karolina Kielar
+200	https://karolinakielar.com/work/ktis	KTIS — Karolina Kielar
+200	https://karolinakielar.com/work/ktis.html	KTIS — Karolina Kielar
+200	https://karolinakielar.com/work/monsoon	Monsoon — Karolina Kielar
+200	https://karolinakielar.com/work/monsoon.html	Monsoon — Karolina Kielar
+200	https://karolinakielar.com/work/partners	&Partners — Karolina Kielar
+200	https://karolinakielar.com/work/partners.html	&Partners — Karolina Kielar
+200	https://karolinakielar.com/work/rapala	Rapala — Karolina Kielar
+200	https://karolinakielar.com/work/rapala.html	Rapala — Karolina Kielar
+200	https://karolinakielar.com/work/zielony-parapet	Zielony Parapet — Karolina Kielar
+200	https://karolinakielar.com/work/zielony-parapet.html	Zielony Parapet — Karolina Kielar
